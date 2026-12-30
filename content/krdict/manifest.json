@@ -1,0 +1,15 @@
+{
+  "name": "KRDICT Hàn–Việt (한국어기초사전)",
+  "author": "Viện Ngôn ngữ Quốc gia Hàn Quốc (국립국어원 · NIKL) · Đóng gói bởi Lyroxide",
+  "version": "2026-10-19 (yomitan-ko-dic 2.0.0)",
+  "revision": "krdict_ko-vi_261203_no-examples",
+  "source": "https://github.com/Lyroxide/yomitan-ko-dic/releases/download/2.0.0/KO-VI.KRDICT.-.no.examples.261203.zip",
+  "sourceSha256": "bd7fa217df82bd076db1de721e3081c05c24908b162cc9c38de54bb49fce1a19",
+  "license": "CC BY-SA 2.0 KR",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/",
+  "origin": "https://krdict.korean.go.kr/vie/mainAction",
+  "changes": "Trích xuất mục từ Hangul, gốc Hanja, từ loại, bậc NIKL (Sơ/Trung/Cao cấp), nghĩa tiếng Việt, bổ sung phân tích biến âm chuẩn [발음] và chỉ mục tìm kiếm.",
+  "entries": 54606,
+  "headwords": 49817,
+  "sha256": "58573f966b767457fe868df702e59f266a5ba22446d06f3abc3c948f843c154f"
+}

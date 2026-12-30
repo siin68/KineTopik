@@ -1,0 +1,1034 @@
+[
+  {
+    "slug": "hangul-nguyen-am",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “Hangul 1: 10 nguyên âm cơ bản & ghép khối” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "아이 … 우유",
+    "framePron": "아이 우유",
+    "frameRoman": "ai uyu",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “아이” (trẻ em, em bé) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "아이",
+      "우유",
+      "오이"
+    ]
+  },
+  {
+    "slug": "hangul-nguyen-am",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “Hangul 1: 10 nguyên âm cơ bản & ghép khối”.",
+    "frameKo": "여우 …?",
+    "framePron": "여우",
+    "frameRoman": "yeou",
+    "hintVi": "Dùng “여우” (con cáo) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "여우",
+      "이",
+      "오"
+    ]
+  },
+  {
+    "slug": "hangul-nguyen-am",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “Hangul 1: 10 nguyên âm cơ bản & ghép khối”.",
+    "frameKo": "네, 어머니 …",
+    "framePron": "네, 어머니",
+    "frameRoman": "ne, eomeoni",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “어머니” (mẹ (trang trọng)).",
+    "terms": [
+      "어머니",
+      "야구",
+      "유리",
+      "우리"
+    ]
+  },
+  {
+    "slug": "hangul-phu-am",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “Hangul 2: Phụ âm Thường – Căng – Bật hơi” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "가다 … 커피",
+    "framePron": "가다 커피",
+    "frameRoman": "gada keopi",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “가다” (đi) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "가다",
+      "커피",
+      "불"
+    ]
+  },
+  {
+    "slug": "hangul-phu-am",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “Hangul 2: Phụ âm Thường – Căng – Bật hơi”.",
+    "frameKo": "빵 …?",
+    "framePron": "빵",
+    "frameRoman": "ppang",
+    "hintVi": "Dùng “빵” (bánh mì) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "빵",
+      "달",
+      "딸"
+    ]
+  },
+  {
+    "slug": "hangul-phu-am",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “Hangul 2: Phụ âm Thường – Căng – Bật hơi”.",
+    "frameKo": "네, 타다 …",
+    "framePron": "네, 타다",
+    "frameRoman": "ne, tada",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “타다” (lên xe, đi phương tiện).",
+    "terms": [
+      "타다",
+      "자다",
+      "쌀",
+      "차"
+    ]
+  },
+  {
+    "slug": "hangul-batchim",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “Hangul 3: Phụ âm cuối (Batchim) & 5 quy tắc Biến âm” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "한국어 … 감사합니다",
+    "framePron": "한구거 감사함니다",
+    "frameRoman": "han-gugeo gamsahamnida",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “한국어” (tiếng Hàn Quốc) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "한국어",
+      "감사합니다",
+      "학교"
+    ]
+  },
+  {
+    "slug": "hangul-batchim",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “Hangul 3: Phụ âm cuối (Batchim) & 5 quy tắc Biến âm”.",
+    "frameKo": "같이 …?",
+    "framePron": "가치",
+    "frameRoman": "gachi",
+    "hintVi": "Dùng “같이” (cùng nhau) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "같이",
+      "좋다",
+      "작년"
+    ]
+  },
+  {
+    "slug": "hangul-batchim",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “Hangul 3: Phụ âm cuối (Batchim) & 5 quy tắc Biến âm”.",
+    "frameKo": "네, 연락 …",
+    "framePron": "네, 열락",
+    "frameRoman": "ne, yeollak",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “연락” (sự liên lạc).",
+    "terms": [
+      "연락",
+      "국물",
+      "축하",
+      "먹다"
+    ]
+  },
+  {
+    "slug": "topik-1-chao-hoi",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “TOPIK 1 · Chào hỏi & Giới thiệu bản thân” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "안녕하세요 … 저",
+    "framePron": "안녕하세요 저",
+    "frameRoman": "annyeonghaseyo jeo",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “안녕하세요” (xin chào (lịch sự)) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "안녕하세요",
+      "저",
+      "이름"
+    ]
+  },
+  {
+    "slug": "topik-1-chao-hoi",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “TOPIK 1 · Chào hỏi & Giới thiệu bản thân”.",
+    "frameKo": "베트남 …?",
+    "framePron": "베트남",
+    "frameRoman": "beteunam",
+    "hintVi": "Dùng “베트남” (Việt Nam) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "베트남",
+      "사람",
+      "학생"
+    ]
+  },
+  {
+    "slug": "topik-1-chao-hoi",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “TOPIK 1 · Chào hỏi & Giới thiệu bản thân”.",
+    "frameKo": "네, 선생님 …",
+    "framePron": "네, 선생님",
+    "frameRoman": "ne, seonsaengnim",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “선생님” (giáo viên, thầy/cô).",
+    "terms": [
+      "선생님",
+      "반갑다",
+      "만나다",
+      "공부하다"
+    ]
+  },
+  {
+    "slug": "topik-1-thoi-gian",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “TOPIK 1 · Thời gian, Ngày tháng & Lịch trình” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "오늘 … 내일",
+    "framePron": "오늘 내일",
+    "frameRoman": "oneul naeil",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “오늘” (hôm nay) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "오늘",
+      "내일",
+      "어제"
+    ]
+  },
+  {
+    "slug": "topik-1-thoi-gian",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “TOPIK 1 · Thời gian, Ngày tháng & Lịch trình”.",
+    "frameKo": "시간 …?",
+    "framePron": "시간",
+    "frameRoman": "sigan",
+    "hintVi": "Dùng “시간” (thời gian, tiếng đồng hồ) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "시간",
+      "아침",
+      "점심"
+    ]
+  },
+  {
+    "slug": "topik-1-thoi-gian",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “TOPIK 1 · Thời gian, Ngày tháng & Lịch trình”.",
+    "frameKo": "네, 저녁 …",
+    "framePron": "네, 저녁",
+    "frameRoman": "ne, jeonyeok",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “저녁” (buổi tối, bữa tối).",
+    "terms": [
+      "저녁",
+      "지금",
+      "매일",
+      "일어나다"
+    ]
+  },
+  {
+    "slug": "topik-2-mua-sam",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “TOPIK 2 · Mua sắm, Giá cả & Yêu cầu lịch sự” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "얼마 … 비싸다",
+    "framePron": "얼마 비싸다",
+    "frameRoman": "eolma bissada",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “얼마” (bao nhiêu (giá tiền)) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "얼마",
+      "비싸다",
+      "싸다"
+    ]
+  },
+  {
+    "slug": "topik-2-mua-sam",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “TOPIK 2 · Mua sắm, Giá cả & Yêu cầu lịch sự”.",
+    "frameKo": "사다 …?",
+    "framePron": "사다",
+    "frameRoman": "sada",
+    "hintVi": "Dùng “사다” (mua) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "사다",
+      "주다",
+      "돈"
+    ]
+  },
+  {
+    "slug": "topik-2-mua-sam",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “TOPIK 2 · Mua sắm, Giá cả & Yêu cầu lịch sự”.",
+    "frameKo": "네, 카드 …",
+    "framePron": "네, 카드",
+    "frameRoman": "ne, kadeu",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “카드” (thẻ (ngân hàng)).",
+    "terms": [
+      "카드",
+      "영수증",
+      "사과",
+      "깎다"
+    ]
+  },
+  {
+    "slug": "topik-2-giao-thong",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “TOPIK 2 · Giao thông, Phương hướng & Hỏi đường” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "지하철 … 버스",
+    "framePron": "지하철 버스",
+    "frameRoman": "jihacheol beoseu",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “지하철” (tàu điện ngầm) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "지하철",
+      "버스",
+      "역"
+    ]
+  },
+  {
+    "slug": "topik-2-giao-thong",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “TOPIK 2 · Giao thông, Phương hướng & Hỏi đường”.",
+    "frameKo": "길 …?",
+    "framePron": "길",
+    "frameRoman": "gil",
+    "hintVi": "Dùng “길” (con đường) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "길",
+      "오른쪽",
+      "왼쪽"
+    ]
+  },
+  {
+    "slug": "topik-2-giao-thong",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “TOPIK 2 · Giao thông, Phương hướng & Hỏi đường”.",
+    "frameKo": "네, 직진 …",
+    "framePron": "네, 직찐",
+    "frameRoman": "ne, jikjjin",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “직진” (đi thẳng).",
+    "terms": [
+      "직진",
+      "내리다",
+      "갈아타다",
+      "가깝다"
+    ]
+  },
+  {
+    "slug": "topik-3-ke-hoach",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “TOPIK 3 · Kế hoạch, Du lịch & Dự định” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "여행 … 계획",
+    "framePron": "여행 계획",
+    "frameRoman": "yeohaeng gyehoek",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “여행” (du lịch, chuyến đi) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "여행",
+      "계획",
+      "예약"
+    ]
+  },
+  {
+    "slug": "topik-3-ke-hoach",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “TOPIK 3 · Kế hoạch, Du lịch & Dự định”.",
+    "frameKo": "준비하다 …?",
+    "framePron": "준비하다",
+    "frameRoman": "junbihada",
+    "hintVi": "Dùng “준비하다” (chuẩn bị) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "준비하다",
+      "출발하다",
+      "도착하다"
+    ]
+  },
+  {
+    "slug": "topik-3-ke-hoach",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “TOPIK 3 · Kế hoạch, Du lịch & Dự định”.",
+    "frameKo": "네, 숙소 …",
+    "framePron": "네, 숙쏘",
+    "frameRoman": "ne, suksso",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “숙소” (chỗ ở, nơi lưu trú).",
+    "terms": [
+      "숙소",
+      "공항",
+      "여권",
+      "추천하다"
+    ]
+  },
+  {
+    "slug": "topik-3-suc-khoe",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “TOPIK 3 · Sức khỏe, Bệnh viện & Lời khuyên” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "병원 … 약국",
+    "framePron": "병원 약꾹",
+    "frameRoman": "byeongwon yakkuk",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “병원” (bệnh viện) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "병원",
+      "약국",
+      "감기"
+    ]
+  },
+  {
+    "slug": "topik-3-suc-khoe",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “TOPIK 3 · Sức khỏe, Bệnh viện & Lời khuyên”.",
+    "frameKo": "아프다 …?",
+    "framePron": "아프다",
+    "frameRoman": "apeuda",
+    "hintVi": "Dùng “아프다” (đau, ốm) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "아프다",
+      "열",
+      "기침"
+    ]
+  },
+  {
+    "slug": "topik-3-suc-khoe",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “TOPIK 3 · Sức khỏe, Bệnh viện & Lời khuyên”.",
+    "frameKo": "네, 쉬다 …",
+    "framePron": "네, 쉬다",
+    "frameRoman": "ne, swida",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “쉬다” (nghỉ ngơi).",
+    "terms": [
+      "쉬다",
+      "처방전",
+      "건강",
+      "운동하다"
+    ]
+  },
+  {
+    "slug": "topik-4-van-hoa",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “TOPIK 4 · Văn hóa, Kính ngữ & So sánh” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "문화 … 전통",
+    "framePron": "문화 전통",
+    "frameRoman": "munhwa jeontong",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “문화” (văn hóa) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "문화",
+      "전통",
+      "예절"
+    ]
+  },
+  {
+    "slug": "topik-4-van-hoa",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “TOPIK 4 · Văn hóa, Kính ngữ & So sánh”.",
+    "frameKo": "명절 …?",
+    "framePron": "명절",
+    "frameRoman": "myeongjeol",
+    "hintVi": "Dùng “명절” (ngày lễ truyền thống (Tết/Trung thu)) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "명절",
+      "경험",
+      "차이"
+    ]
+  },
+  {
+    "slug": "topik-4-van-hoa",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “TOPIK 4 · Văn hóa, Kính ngữ & So sánh”.",
+    "frameKo": "네, 존댓말 …",
+    "framePron": "네, 존댄말",
+    "frameRoman": "ne, jondaenmal",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “존댓말” (kính ngữ, lời nói lịch sự).",
+    "terms": [
+      "존댓말",
+      "반말",
+      "어울리다",
+      "익숙하다"
+    ]
+  },
+  {
+    "slug": "topik-4-nguyen-nhan",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “TOPIK 4 · Tin tức, Nguyên nhân & Giải pháp” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "영향 … 원인",
+    "framePron": "영향 워닌",
+    "frameRoman": "yeonghyang wonin",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “영향” (sự ảnh hưởng) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "영향",
+      "원인",
+      "결과"
+    ]
+  },
+  {
+    "slug": "topik-4-nguyen-nhan",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “TOPIK 4 · Tin tức, Nguyên nhân & Giải pháp”.",
+    "frameKo": "해결하다 …?",
+    "framePron": "해결하다",
+    "frameRoman": "haegyeolhada",
+    "hintVi": "Dùng “해결하다” (giải quyết) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "해결하다",
+      "증가하다",
+      "감소하다"
+    ]
+  },
+  {
+    "slug": "topik-4-nguyen-nhan",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “TOPIK 4 · Tin tức, Nguyên nhân & Giải pháp”.",
+    "frameKo": "네, 변화 …",
+    "framePron": "네, 변화",
+    "frameRoman": "ne, byeonhwa",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “변화” (sự thay đổi, biến đổi).",
+    "terms": [
+      "변화",
+      "중요하다",
+      "필요하다",
+      "조사하다"
+    ]
+  },
+  {
+    "slug": "topik-5-kinh-te",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “TOPIK 5 · Kinh tế, Tiêu dùng & Môi trường” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "경제 … 환경",
+    "framePron": "경제 환경",
+    "frameRoman": "gyeongje hwan-gyeong",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “경제” (kinh tế) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "경제",
+      "환경",
+      "소비"
+    ]
+  },
+  {
+    "slug": "topik-5-kinh-te",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “TOPIK 5 · Kinh tế, Tiêu dùng & Môi trường”.",
+    "frameKo": "절약하다 …?",
+    "framePron": "저랴카다",
+    "frameRoman": "jeoryakada",
+    "hintVi": "Dùng “절약하다” (tiết kiệm) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "절약하다",
+      "정책",
+      "재활용"
+    ]
+  },
+  {
+    "slug": "topik-5-kinh-te",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “TOPIK 5 · Kinh tế, Tiêu dùng & Môi trường”.",
+    "frameKo": "네, 오염 …",
+    "framePron": "네, 오염",
+    "frameRoman": "ne, oyeom",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “오염” (sự ô nhiễm).",
+    "terms": [
+      "오염",
+      "발전하다",
+      "투자",
+      "지속"
+    ]
+  },
+  {
+    "slug": "topik-5-tranh-luan",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “TOPIK 5 · Lập luận, Quan điểm & Phân tích” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "주장 … 근거",
+    "framePron": "주장 근거",
+    "frameRoman": "jujang geun-geo",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “주장” (luận điểm, chủ trương) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "주장",
+      "근거",
+      "의견"
+    ]
+  },
+  {
+    "slug": "topik-5-tranh-luan",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “TOPIK 5 · Lập luận, Quan điểm & Phân tích”.",
+    "frameKo": "찬성하다 …?",
+    "framePron": "찬성하다",
+    "frameRoman": "chanseonghada",
+    "hintVi": "Dùng “찬성하다” (tán thành, ủng hộ) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "찬성하다",
+      "반대하다",
+      "객관적"
+    ]
+  },
+  {
+    "slug": "topik-5-tranh-luan",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “TOPIK 5 · Lập luận, Quan điểm & Phân tích”.",
+    "frameKo": "네, 분석하다 …",
+    "framePron": "네, 분서카다",
+    "frameRoman": "ne, bunseokada",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “분석하다” (phân tích).",
+    "terms": [
+      "분석하다",
+      "관점",
+      "설득하다",
+      "한계"
+    ]
+  },
+  {
+    "slug": "topik-6-chuyen-luan",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “TOPIK 6 · Chuyên luận Xã hội & Đổi mới” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "고령화 … 저출산",
+    "framePron": "고령화 저출산",
+    "frameRoman": "goryeonghwa jeochulsan",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “고령화” (sự già hóa dân số) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "고령화",
+      "저출산",
+      "복지"
+    ]
+  },
+  {
+    "slug": "topik-6-chuyen-luan",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “TOPIK 6 · Chuyên luận Xã hội & Đổi mới”.",
+    "frameKo": "격차 …?",
+    "framePron": "격차",
+    "frameRoman": "gyeokcha",
+    "hintVi": "Dùng “격차” (khoảng cách chênh lệch) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "격차",
+      "대응하다",
+      "구조적"
+    ]
+  },
+  {
+    "slug": "topik-6-chuyen-luan",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “TOPIK 6 · Chuyên luận Xã hội & Đổi mới”.",
+    "frameKo": "네, 혁신 …",
+    "framePron": "네, 혁씬",
+    "frameRoman": "ne, hyeokssin",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “혁신” (sự đổi mới sáng tạo).",
+    "terms": [
+      "혁신",
+      "제도",
+      "공공",
+      "모색하다"
+    ]
+  },
+  {
+    "slug": "topik-6-thanh-ngu",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “TOPIK 6 · Ngôn ngữ Báo chí & Thành ngữ (사자성어)” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "일석이조 … 역지사지",
+    "framePron": "일서기조 역찌사지",
+    "frameRoman": "ilseogijo yeokjjisaji",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “일석이조” (một công đôi việc) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "일석이조",
+      "역지사지",
+      "설상가상"
+    ]
+  },
+  {
+    "slug": "topik-6-thanh-ngu",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “TOPIK 6 · Ngôn ngữ Báo chí & Thành ngữ (사자성어)”.",
+    "frameKo": "자업자득 …?",
+    "framePron": "자업짜득",
+    "frameRoman": "jaeopjjadeuk",
+    "hintVi": "Dùng “자업자득” (tự làm tự chịu) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "자업자득",
+      "동문서답",
+      "보도하다"
+    ]
+  },
+  {
+    "slug": "topik-6-thanh-ngu",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “TOPIK 6 · Ngôn ngữ Báo chí & Thành ngữ (사자성어)”.",
+    "frameKo": "네, 논란 …",
+    "framePron": "네, 놀란",
+    "frameRoman": "ne, nollan",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “논란” (tranh cãi, lùm xùm).",
+    "terms": [
+      "논란",
+      "추세",
+      "시사하다",
+      "전망"
+    ]
+  },
+  {
+    "slug": "doi-song-quan-an",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “Đời sống 1: Quán ăn Hàn Quốc & Gọi món” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "식당 … 메뉴",
+    "framePron": "식땅 메뉴",
+    "frameRoman": "sikttang menyu",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “식당” (quán ăn, nhà hàng) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "식당",
+      "메뉴",
+      "김치찌개"
+    ]
+  },
+  {
+    "slug": "doi-song-quan-an",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “Đời sống 1: Quán ăn Hàn Quốc & Gọi món”.",
+    "frameKo": "비빔밥 …?",
+    "framePron": "비빔밥",
+    "frameRoman": "bibimbap",
+    "hintVi": "Dùng “비빔밥” (cơm trộn Hàn Quốc) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "비빔밥",
+      "맵다",
+      "맛있다"
+    ]
+  },
+  {
+    "slug": "doi-song-quan-an",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “Đời sống 1: Quán ăn Hàn Quốc & Gọi món”.",
+    "frameKo": "네, 주문하다 …",
+    "framePron": "네, 주문하다",
+    "frameRoman": "ne, jumunhada",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “주문하다” (gọi món, đặt hàng).",
+    "terms": [
+      "주문하다",
+      "숟가락",
+      "반찬",
+      "계산하다"
+    ]
+  },
+  {
+    "slug": "doi-song-gia-dinh",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “Đời sống 2: Gia đình, Xưng hô & Kính ngữ” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "가족 … 부모님",
+    "framePron": "가족 부모님",
+    "frameRoman": "gajok bumonim",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “가족” (gia đình) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "가족",
+      "부모님",
+      "아버지"
+    ]
+  },
+  {
+    "slug": "doi-song-gia-dinh",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “Đời sống 2: Gia đình, Xưng hô & Kính ngữ”.",
+    "frameKo": "형 …?",
+    "framePron": "형",
+    "frameRoman": "hyeong",
+    "hintVi": "Dùng “형” (anh trai (nam gọi)) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "형",
+      "누나",
+      "오빠"
+    ]
+  },
+  {
+    "slug": "doi-song-gia-dinh",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “Đời sống 2: Gia đình, Xưng hô & Kính ngữ”.",
+    "frameKo": "네, 언니 …",
+    "framePron": "네, 언니",
+    "frameRoman": "ne, eonni",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “언니” (chị gái (nữ gọi)).",
+    "terms": [
+      "언니",
+      "동생",
+      "계시다",
+      "드시다"
+    ]
+  },
+  {
+    "slug": "doi-song-nha-o",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “Đời sống 3: Thuê nhà, Tiện ích & Phân loại rác” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "집 … 월세",
+    "framePron": "집 월세",
+    "frameRoman": "jip wolse",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “집” (ngôi nhà) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "집",
+      "월세",
+      "보증금"
+    ]
+  },
+  {
+    "slug": "doi-song-nha-o",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “Đời sống 3: Thuê nhà, Tiện ích & Phân loại rác”.",
+    "frameKo": "계약 …?",
+    "framePron": "계약",
+    "frameRoman": "gyeyak",
+    "hintVi": "Dùng “계약” (hợp đồng) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "계약",
+      "쓰레기",
+      "분리수거"
+    ]
+  },
+  {
+    "slug": "doi-song-nha-o",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “Đời sống 3: Thuê nhà, Tiện ích & Phân loại rác”.",
+    "frameKo": "네, 세탁기 …",
+    "framePron": "네, 세탁끼",
+    "frameRoman": "ne, setakki",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “세탁기” (máy giặt).",
+    "terms": [
+      "세탁기",
+      "에어컨",
+      "관리비",
+      "이사하다"
+    ]
+  },
+  {
+    "slug": "van-phong-cong-so",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “Văn phòng 1: Email, Báo cáo & Kính ngữ công sở” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "회사 … 사무실",
+    "framePron": "회사 사무실",
+    "frameRoman": "hoesa samusil",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “회사” (công ty) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "회사",
+      "사무실",
+      "출근하다"
+    ]
+  },
+  {
+    "slug": "van-phong-cong-so",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “Văn phòng 1: Email, Báo cáo & Kính ngữ công sở”.",
+    "frameKo": "퇴근하다 …?",
+    "framePron": "퇴근하다",
+    "frameRoman": "toegeunhada",
+    "hintVi": "Dùng “퇴근하다” (tan làm) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "퇴근하다",
+      "이메일",
+      "첨부하다"
+    ]
+  },
+  {
+    "slug": "van-phong-cong-so",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “Văn phòng 1: Email, Báo cáo & Kính ngữ công sở”.",
+    "frameKo": "네, 확인하다 …",
+    "framePron": "네, 화긴하다",
+    "frameRoman": "ne, hwaginhada",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “확인하다” (kiểm tra, xác nhận).",
+    "terms": [
+      "확인하다",
+      "부탁드리다",
+      "보고서",
+      "결재"
+    ]
+  },
+  {
+    "slug": "van-phong-hop-nhom",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “Văn phòng 2: Họp nhóm, Tiến độ & Phỏng vấn” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "회의 … 일정",
+    "framePron": "회의 일정",
+    "frameRoman": "hoeui iljeong",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “회의” (cuộc họp) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "회의",
+      "일정",
+      "마감"
+    ]
+  },
+  {
+    "slug": "van-phong-hop-nhom",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “Văn phòng 2: Họp nhóm, Tiến độ & Phỏng vấn”.",
+    "frameKo": "담당자 …?",
+    "framePron": "담당자",
+    "frameRoman": "damdangja",
+    "hintVi": "Dùng “담당자” (người phụ trách) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "담당자",
+      "진행하다",
+      "수정하다"
+    ]
+  },
+  {
+    "slug": "van-phong-hop-nhom",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “Văn phòng 2: Họp nhóm, Tiến độ & Phỏng vấn”.",
+    "frameKo": "네, 면접 …",
+    "framePron": "네, 면접",
+    "frameRoman": "ne, myeonjeop",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “면접” (buổi phỏng vấn).",
+    "terms": [
+      "면접",
+      "경력",
+      "지원하다",
+      "협력하다"
+    ]
+  },
+  {
+    "slug": "nha-may-ca-lam",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “Nhà máy 1: Ca làm việc, Tăng ca & Lương EPS” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "공장 … 근무",
+    "framePron": "공장 근무",
+    "frameRoman": "gongjang geunmu",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “공장” (nhà máy, công xưởng) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "공장",
+      "근무",
+      "교대"
+    ]
+  },
+  {
+    "slug": "nha-may-ca-lam",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “Nhà máy 1: Ca làm việc, Tăng ca & Lương EPS”.",
+    "frameKo": "야근 …?",
+    "framePron": "야근",
+    "frameRoman": "yageun",
+    "hintVi": "Dùng “야근” (làm ca đêm) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "야근",
+      "잔업",
+      "휴게시간"
+    ]
+  },
+  {
+    "slug": "nha-may-ca-lam",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “Nhà máy 1: Ca làm việc, Tăng ca & Lương EPS”.",
+    "frameKo": "네, 월급 …",
+    "framePron": "네, 월급",
+    "frameRoman": "ne, wolgeup",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “월급” (tiền lương tháng).",
+    "terms": [
+      "월급",
+      "명세서",
+      "계약서",
+      "지각"
+    ]
+  },
+  {
+    "slug": "nha-may-an-toan",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “Nhà máy 2: An toàn lao động & Thiết bị bảo hộ” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "안전 … 안전모",
+    "framePron": "안전 안전모",
+    "frameRoman": "anjeon anjeonmo",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “안전” (sự an toàn) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "안전",
+      "안전모",
+      "안전화"
+    ]
+  },
+  {
+    "slug": "nha-may-an-toan",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “Nhà máy 2: An toàn lao động & Thiết bị bảo hộ”.",
+    "frameKo": "장갑 …?",
+    "framePron": "장갑",
+    "frameRoman": "janggap",
+    "hintVi": "Dùng “장갑” (găng tay bảo hộ) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "장갑",
+      "보호안경",
+      "위험"
+    ]
+  },
+  {
+    "slug": "nha-may-an-toan",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “Nhà máy 2: An toàn lao động & Thiết bị bảo hộ”.",
+    "frameKo": "네, 금지 …",
+    "framePron": "네, 금지",
+    "frameRoman": "ne, geumji",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “금지” (nghiêm cấm).",
+    "terms": [
+      "금지",
+      "주의하다",
+      "비상구",
+      "소화기"
+    ]
+  },
+  {
+    "slug": "nha-may-chat-luong",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “Nhà máy 3: Dây chuyền sản xuất & Kiểm tra QC” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "생산 … 공정",
+    "framePron": "생산 공정",
+    "frameRoman": "saengsan gongjeong",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “생산” (sản xuất) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "생산",
+      "공정",
+      "기계"
+    ]
+  },
+  {
+    "slug": "nha-may-chat-luong",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “Nhà máy 3: Dây chuyền sản xuất & Kiểm tra QC”.",
+    "frameKo": "작동하다 …?",
+    "framePron": "작똥하다",
+    "frameRoman": "jakttonghada",
+    "hintVi": "Dùng “작동하다” (vận hành, hoạt động) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "작동하다",
+      "부품",
+      "조립하다"
+    ]
+  },
+  {
+    "slug": "nha-may-chat-luong",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “Nhà máy 3: Dây chuyền sản xuất & Kiểm tra QC”.",
+    "frameKo": "네, 검사하다 …",
+    "framePron": "네, 검사하다",
+    "frameRoman": "ne, geomsahada",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “검사하다” (kiểm tra, kiểm định).",
+    "terms": [
+      "검사하다",
+      "품질",
+      "불량품",
+      "정상"
+    ]
+  },
+  {
+    "slug": "nha-may-kho-van",
+    "group": 0,
+    "situationVi": "Áp dụng từ nhóm đầu bài “Nhà máy 4: Báo cáo sự cố, Kho vận & Đóng gói” để tự giới thiệu hoặc mô tả tình huống của chính bạn.",
+    "frameKo": "고장 … 수리하다",
+    "framePron": "고장 수리하다",
+    "frameRoman": "gojang surihada",
+    "hintVi": "Thử đặt một câu hoàn chỉnh chứa “고장” (sự hỏng hóc) và chia đúng đuôi lịch sự.",
+    "terms": [
+      "고장",
+      "수리하다",
+      "보고하다"
+    ]
+  },
+  {
+    "slug": "nha-may-kho-van",
+    "group": 1,
+    "situationVi": "Đặt câu hỏi lịch sự cho đồng nghiệp hoặc bạn Hàn Quốc liên quan đến chủ đề “Nhà máy 4: Báo cáo sự cố, Kho vận & Đóng gói”.",
+    "frameKo": "창고 …?",
+    "framePron": "창고",
+    "frameRoman": "changgo",
+    "hintVi": "Dùng “창고” (nhà kho) kết thúc bằng -아요/어요? hoặc -습니까?.",
+    "terms": [
+      "창고",
+      "포장하다",
+      "상자"
+    ]
+  },
+  {
+    "slug": "nha-may-kho-van",
+    "group": 2,
+    "situationVi": "Phản hồi tự nhiên trong bối cảnh thực tế theo mẫu bài “Nhà máy 4: Báo cáo sự cố, Kho vận & Đóng gói”.",
+    "frameKo": "네, 지게차 …",
+    "framePron": "네, 지게차",
+    "frameRoman": "ne, jigecha",
+    "hintVi": "Bắt đầu bằng 네/아니요 rồi nối ý dùng “지게차” (xe nâng hàng).",
+    "terms": [
+      "지게차",
+      "출하",
+      "납기",
+      "재고"
+    ]
+  }
+]

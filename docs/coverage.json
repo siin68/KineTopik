@@ -1,0 +1,40 @@
+{
+  "byLevel": [
+    {
+      "_count": 20,
+      "level": "1"
+    },
+    {
+      "_count": 20,
+      "level": "4"
+    },
+    {
+      "_count": 20,
+      "level": "6"
+    },
+    {
+      "_count": 20,
+      "level": "3"
+    },
+    {
+      "_count": 120,
+      "level": null
+    },
+    {
+      "_count": 20,
+      "level": "2"
+    },
+    {
+      "_count": 20,
+      "level": "5"
+    }
+  ],
+  "lessons": 24,
+  "questions": 288,
+  "examples": 142,
+  "dialogues": 24,
+  "jamos": 40,
+  "audio": 0,
+  "words": 240,
+  "needsReview": 0
+}

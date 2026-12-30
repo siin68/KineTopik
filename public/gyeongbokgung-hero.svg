@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f6f2"/>
+      <stop offset="48%" stop-color="#f6f3ea"/>
+      <stop offset="100%" stop-color="#ebe6d9"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="76%" cy="28%" r="28%">
+      <stop offset="0%" stop-color="#f48b63" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#e9b27a" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#f6f6f2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9cb5cc" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#dce4ea" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="mtnMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#587b9e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#c3d3de" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="mtnNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c537a" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#7695aa" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="leftFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f6f6f2" stop-opacity="1"/>
+      <stop offset="38%" stop-color="#f6f6f2" stop-opacity="0.96"/>
+      <stop offset="58%" stop-color="#f6f6f2" stop-opacity="0.35"/>
+      <stop offset="76%" stop-color="#f6f6f2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="roofGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22354a"/>
+      <stop offset="100%" stop-color="#354f6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="720" fill="url(#sky)"/>
+  <rect width="1440" height="720" fill="url(#sunGlow)"/>
+  <!-- Rising Korean Sun -->
+  <circle cx="1065" cy="195" r="70" fill="#d9583e" opacity="0.88"/>
+  <circle cx="1065" cy="195" r="88" fill="#e98463" opacity="0.22"/>
+  <!-- Far Bukhansan Mountains -->
+  <path d="M520 500 Q690 300 845 355 T1135 280 Q1290 225 1440 315 L1440 720 L520 720 Z" fill="url(#mtnFar)"/>
+  <!-- Mid Layered Mountains -->
+  <path d="M460 560 Q640 390 805 430 T1090 350 Q1255 305 1440 385 L1440 720 L460 720 Z" fill="url(#mtnMid)"/>
+  <!-- Pine-covered Namsan ridge -->
+  <path d="M620 620 Q820 475 995 510 T1295 435 Q1375 415 1440 445 L1440 720 L620 720 Z" fill="url(#mtnNear)"/>
+  <!-- Palace / Hanok Stone Terrace -->
+  <path d="M880 565 L1440 520 L1440 720 L820 720 Z" fill="#d5cbb8"/>
+  <path d="M880 565 L1440 520 L1440 544 L868 590 Z" fill="#b7ab94"/>
+  <!-- Traditional Gyeongbokgung Pavilion -->
+  <g transform="translate(990, 295)">
+    <!-- Columns -->
+    <rect x="65" y="130" width="16" height="115" fill="#9a3328"/>
+    <rect x="132" y="130" width="16" height="115" fill="#9a3328"/>
+    <rect x="200" y="130" width="16" height="115" fill="#9a3328"/>
+    <rect x="268" y="130" width="16" height="115" fill="#9a3328"/>
+    <!-- Hanji lattice doors -->
+    <rect x="85" y="145" width="43" height="90" rx="2" fill="#f7ebd2" stroke="#6f442c" stroke-width="3"/>
+    <rect x="152" y="145" width="44" height="90" rx="2" fill="#f7ebd2" stroke="#6f442c" stroke-width="3"/>
+    <rect x="220" y="145" width="44" height="90" rx="2" fill="#f7ebd2" stroke="#6f442c" stroke-width="3"/>
+    <!-- Dancheong Beam -->
+    <rect x="44" y="114" width="260" height="18" rx="3" fill="#1d6d5a"/>
+    <rect x="52" y="124" width="244" height="6" fill="#c94333"/>
+    <!-- Lower Curved Hanok Roof -->
+    <path d="M0 112 Q85 96 174 72 Q263 96 348 112 Q290 124 174 122 Q58 124 0 112 Z" fill="url(#roofGrad)"/>
+    <!-- Upper Pavilion Storey -->
+    <rect x="92" y="54" width="164" height="36" fill="#9a3328"/>
+    <rect x="108" y="60" width="132" height="24" fill="#f5e6c8"/>
+    <rect x="84" y="46" width="180" height="12" fill="#1d6d5a"/>
+    <!-- Upper Curved Roof with upturned eaves -->
+    <path d="M40 48 Q115 34 174 6 Q233 34 308 48 Q250 58 174 56 Q98 58 40 48 Z" fill="#1b2b3d"/>
+    <path d="M126 14 L222 14" stroke="#d9d2c5" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Bukchon Hanok secondary roof foreground right -->
+  <g transform="translate(835, 485)">
+    <path d="M0 64 Q75 44 145 20 Q215 44 295 64 L278 78 L18 78 Z" fill="#2c4159"/>
+    <rect x="34" y="78" width="225" height="90" fill="#efe6d5"/>
+    <rect x="46" y="78" width="12" height="90" fill="#7d4a2d"/>
+    <rect x="142" y="78" width="12" height="90" fill="#7d4a2d"/>
+    <rect x="236" y="78" width="12" height="90" fill="#7d4a2d"/>
+  </g>
+  <!-- Graceful swallows -->
+  <path d="M775 155 Q792 142 805 158 Q818 144 835 150 Q817 156 805 166 Q793 156 775 155 Z" fill="#243a50" opacity="0.72"/>
+  <path d="M862 122 Q875 112 885 124 Q895 114 908 119 Q894 123 885 130 Q876 122 862 122 Z" fill="#243a50" opacity="0.6"/>
+  <!-- Soft autumn maple accents upper right -->
+  <g opacity="0.82">
+    <circle cx="1365" cy="95" r="24" fill="#c94632"/>
+    <circle cx="1402" cy="128" r="20" fill="#e06f47"/>
+    <circle cx="1325" cy="126" r="16" fill="#d9583e"/>
+    <circle cx="1390" cy="65" r="18" fill="#1d6d5a"/>
+    <circle cx="1348" cy="58" r="15" fill="#2b7e68"/>
+  </g>
+  <!-- Calm Hanji Mist Fade on Left 45% for Typography -->
+  <rect width="1440" height="720" fill="url(#leftFade)"/>
+</svg>

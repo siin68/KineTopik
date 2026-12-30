@@ -1,0 +1,4036 @@
+[
+  {
+    "slug": "hangul-nguyen-am",
+    "title": "Hangul 1: 10 nguyên âm cơ bản & ghép khối",
+    "track": "hangul",
+    "level": "",
+    "objective": "Nhận diện 10 nguyên âm cơ bản, vai trò âm câm ㅇ và cách ghép khối Hangul trái–phải, trên–dưới.",
+    "grammar": "Mỗi âm tiết tiếng Hàn là một khối vuông bắt buộc có Phụ âm đầu + Nguyên âm. Khi âm tiết bắt đầu bằng nguyên âm, viết ㅇ (âm câm) đứng trước: ㅏ→아, ㅗ→오. Nguyên âm đứng (ㅏ,ㅓ,ㅣ) viết bên phải phụ âm; nguyên âm nằm (ㅗ,ㅜ,ㅡ) viết bên dưới phụ âm.",
+    "words": [
+      {
+        "hangul": "아이",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "아이",
+        "romanization": "ai",
+        "meaningVi": "trẻ em, em bé",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Ghép hai nguyên âm cơ bản ㅏ (a) và ㅣ (i)."
+      },
+      {
+        "hangul": "우유",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "우유",
+        "romanization": "uyu",
+        "meaningVi": "sữa tươi",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Nguyên âm tròn môi ㅜ (u) và ㅠ (yu) viết dưới ㅇ."
+      },
+      {
+        "hangul": "오이",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "오이",
+        "romanization": "oi",
+        "meaningVi": "quả dưa chuột",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "ㅗ chu tròn môi rõ như 'ô', tránh nhầm với ㅓ."
+      },
+      {
+        "hangul": "여우",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "여우",
+        "romanization": "yeou",
+        "meaningVi": "con cáo",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "ㅕ là y + eo, không tròn môi."
+      },
+      {
+        "hangul": "이",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "이",
+        "romanization": "i",
+        "meaningVi": "răng / số hai / này",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "오",
+        "hanja": "五",
+        "sinoVi": "Ngũ",
+        "pronunciation": "오",
+        "romanization": "o",
+        "meaningVi": "số năm (Hán–Hàn)",
+        "pos": "Số từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "어머니",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "어머니",
+        "romanization": "eomeoni",
+        "meaningVi": "mẹ (trang trọng)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "ㅓ mở miệng dọc, phân biệt với ㅗ."
+      },
+      {
+        "hangul": "야구",
+        "hanja": "野球",
+        "sinoVi": "Dã cầu",
+        "pronunciation": "야구",
+        "romanization": "yagu",
+        "meaningVi": "bóng chày",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "유리",
+        "hanja": "琉璃",
+        "sinoVi": "Lưu ly",
+        "pronunciation": "유리",
+        "romanization": "yuri",
+        "meaningVi": "thủy tinh, kính",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "우리",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "우리",
+        "romanization": "uri",
+        "meaningVi": "chúng tôi, chúng ta",
+        "pos": "Đại từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Người Hàn dùng 우리 rất nhiều (우리 나라, 우리 엄마)."
+      }
+    ],
+    "examples": [
+      {
+        "text": "아이가 우유를 마셔요.",
+        "pronunciation": "아이가 우유를 마셔요.",
+        "romanization": "aiga uyureul masyeoyo.",
+        "translationVi": "Em bé đang uống sữa."
+      },
+      {
+        "text": "어머니가 오이를 씻어요.",
+        "pronunciation": "어머니가 오이를 씨서요.",
+        "romanization": "eomeoniga oireul ssiseoyo.",
+        "translationVi": "Mẹ đang rửa dưa chuột."
+      },
+      {
+        "text": "우리는 야구를 좋아해요.",
+        "pronunciation": "우리는 야구를 조아해요.",
+        "romanization": "urineun yagureul joahaeyo.",
+        "translationVi": "Chúng tôi thích môn bóng chày."
+      },
+      {
+        "text": "여우가 산에 있어요.",
+        "pronunciation": "여우가 사네 이써요.",
+        "romanization": "yeouga sane isseoyo.",
+        "translationVi": "Con cáo ở trên núi."
+      },
+      {
+        "text": "이 우유는 맛있어요.",
+        "pronunciation": "이 우유는 마시써요.",
+        "romanization": "i uyuneun masisseoyo.",
+        "translationVi": "Hộp sữa này rất ngon."
+      }
+    ],
+    "tokens": [
+      "아이가",
+      "우유를",
+      "마셔요"
+    ]
+  },
+  {
+    "slug": "hangul-phu-am",
+    "title": "Hangul 2: Phụ âm Thường – Căng – Bật hơi",
+    "track": "hangul",
+    "level": "",
+    "objective": "Phân biệt chuẩn 3 nhóm phụ âm tiếng Hàn: Thường (ㄱㄷㅂㅈㅅ), Căng (ㄲㄸㅃㅉㅆ) và Bật hơi (ㅋㅌㅍㅊ).",
+    "grammar": "Khác với tiếng Việt, phụ âm Hàn chia 3 bậc: (1) Âm thường ㄱ/ㄷ/ㅂ/ㅈ đầu từ đọc nhẹ và trầm, giữa hai nguyên âm vang mềm như g/d/b/j; (2) Âm căng ㄲ/ㄸ/ㅃ/ㅉ/ㅆ nén hơi, đọc dứt khoát và cao giọng; (3) Âm bật hơi ㅋ/ㅌ/ㅍ/ㅊ đẩy luồng gió mạnh.",
+    "words": [
+      {
+        "hangul": "가다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "가다",
+        "romanization": "gada",
+        "meaningVi": "đi",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": "ㄱ đầu từ đọc nhẹ giữa k và g."
+      },
+      {
+        "hangul": "커피",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "커피",
+        "romanization": "keopi",
+        "meaningVi": "cà phê",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Cả ㅋ và ㅍ đều bật hơi mạnh; ㅓ không tròn môi."
+      },
+      {
+        "hangul": "불",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "불",
+        "romanization": "bul",
+        "meaningVi": "lửa, ánh đèn",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "So sánh cặp 3: 불 (lửa) – 뿔 (sừng) – 풀 (cỏ)."
+      },
+      {
+        "hangul": "빵",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "빵",
+        "romanization": "ppang",
+        "meaningVi": "bánh mì",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "ㅃ âm căng mím môi, khác với 방 (phòng)."
+      },
+      {
+        "hangul": "달",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "달",
+        "romanization": "dal",
+        "meaningVi": "mặt trăng, tháng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "So sánh cặp 3: 달 (trăng) – 딸 (con gái) – 탈 (mặt nạ)."
+      },
+      {
+        "hangul": "딸",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "딸",
+        "romanization": "ttal",
+        "meaningVi": "con gái",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "ㄸ âm căng đầu lưỡi, không bật gió."
+      },
+      {
+        "hangul": "타다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "타다",
+        "romanization": "tada",
+        "meaningVi": "lên xe, đi phương tiện",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": "ㅌ bật hơi mạnh."
+      },
+      {
+        "hangul": "자다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "자다",
+        "romanization": "jada",
+        "meaningVi": "ngủ",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": "So sánh: 자다 (ngủ) – 짜다 (mặn) – 차다 (lạnh)."
+      },
+      {
+        "hangul": "쌀",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "쌀",
+        "romanization": "ssal",
+        "meaningVi": "gạo",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "ㅆ âm rít căng, khác với 살 (tuổi)."
+      },
+      {
+        "hangul": "차",
+        "hanja": "茶/車",
+        "sinoVi": "Trà / Xa",
+        "pronunciation": "차",
+        "romanization": "cha",
+        "meaningVi": "trà / xe ô tô",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "아침에 빵과 커피를 먹어요.",
+        "pronunciation": "아치메 빵과 커피를 머거요.",
+        "romanization": "achime ppanggwa keopireul meogeoyo.",
+        "translationVi": "Buổi sáng tôi ăn bánh mì và uống cà phê."
+      },
+      {
+        "text": "우리 딸이 차를 타요.",
+        "pronunciation": "우리 따리 차를 타요.",
+        "romanization": "uri ttari chareul tayo.",
+        "translationVi": "Con gái tôi lên xe."
+      },
+      {
+        "text": "오늘 밤 달이 밝아요.",
+        "pronunciation": "오늘 밤 다리 발가요.",
+        "romanization": "oneul bam dari balgayo.",
+        "translationVi": "Đêm nay mặt trăng thật sáng."
+      },
+      {
+        "text": "시장에서 쌀을 사요.",
+        "pronunciation": "시장에서 싸를 사요.",
+        "romanization": "sijangeseo ssareul sayo.",
+        "translationVi": "Tôi mua gạo ở chợ."
+      },
+      {
+        "text": "방에 불을 켜세요.",
+        "pronunciation": "방에 부를 켜세요.",
+        "romanization": "bange bureul kyeoseyo.",
+        "translationVi": "Xin hãy bật đèn trong phòng."
+      }
+    ],
+    "tokens": [
+      "아침에",
+      "빵과",
+      "커피를",
+      "먹어요"
+    ]
+  },
+  {
+    "slug": "hangul-batchim",
+    "title": "Hangul 3: Phụ âm cuối (Batchim) & 5 quy tắc Biến âm",
+    "track": "hangul",
+    "level": "",
+    "objective": "Nắm 7 âm đại diện của Batchim và đọc đúng nối âm, mũi hóa, căng âm, bật hơi hóa, vòm hóa.",
+    "grammar": "Mọi phụ âm cuối đều rút về 7 âm đại diện: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. Trong lời nói tự nhiên: (1) Nối âm: 한국어 [한구거]; (2) Mũi hóa: 감사합니다 [감사함니다]; (3) Căng âm: 학교 [학꾜]; (4) Bật hơi hóa: 좋다 [조타]; (5) Vòm hóa: 같이 [가치]; (6) Nhũ âm hóa: 연락 [열락].",
+    "words": [
+      {
+        "hangul": "한국어",
+        "hanja": "韓國語",
+        "sinoVi": "Hàn Quốc ngữ",
+        "pronunciation": "한구거",
+        "romanization": "han-gugeo",
+        "meaningVi": "tiếng Hàn Quốc",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Nối âm: ㄱ cuối nối sang 어 → [한구거]."
+      },
+      {
+        "hangul": "감사합니다",
+        "hanja": "感謝",
+        "sinoVi": "Cảm tạ",
+        "pronunciation": "감사함니다",
+        "romanization": "gamsahamnida",
+        "meaningVi": "xin cảm ơn (trang trọng)",
+        "pos": "Lời giao tiếp",
+        "irregular": "",
+        "politeness": "trang trọng",
+        "usageNote": "Mũi hóa: ㅂ + ㄴ → ㅁ + ㄴ → [감사함니다]."
+      },
+      {
+        "hangul": "학교",
+        "hanja": "學校",
+        "sinoVi": "Học hiệu",
+        "pronunciation": "학꾜",
+        "romanization": "hakkyo",
+        "meaningVi": "trường học",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm: ㄱ + ㄱ → [학꾜]."
+      },
+      {
+        "hangul": "같이",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "가치",
+        "romanization": "gachi",
+        "meaningVi": "cùng nhau",
+        "pos": "Phó từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Vòm hóa: ㅌ + 이 → [가치]."
+      },
+      {
+        "hangul": "좋다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "조타",
+        "romanization": "jota",
+        "meaningVi": "tốt, hay, thích",
+        "pos": "Tính từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": "Bật hơi hóa: ㅎ + ㄷ → [조타]; gặp nguyên âm lược ㅎ → 좋아요 [조아요]."
+      },
+      {
+        "hangul": "작년",
+        "hanja": "昨年",
+        "sinoVi": "Tạc niên",
+        "pronunciation": "장년",
+        "romanization": "jangnyeon",
+        "meaningVi": "năm ngoái",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Mũi hóa: ㄱ + ㄴ → ㅇ + ㄴ → [장년]."
+      },
+      {
+        "hangul": "연락",
+        "hanja": "連絡",
+        "sinoVi": "Liên lạc",
+        "pronunciation": "열락",
+        "romanization": "yeollak",
+        "meaningVi": "sự liên lạc",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Nhũ âm hóa: ㄴ + ㄹ → ㄹ + ㄹ → [열락]."
+      },
+      {
+        "hangul": "국물",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "궁물",
+        "romanization": "gungmul",
+        "meaningVi": "nước canh, nước dùng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Mũi hóa: ㄱ + ㅁ → ㅇ + ㅁ → [궁물]."
+      },
+      {
+        "hangul": "축하",
+        "hanja": "祝賀",
+        "sinoVi": "Chúc hạ",
+        "pronunciation": "추카",
+        "romanization": "chuka",
+        "meaningVi": "lời chúc mừng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Bật hơi hóa: ㄱ + ㅎ → ㅋ → [추카]."
+      },
+      {
+        "hangul": "먹다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "먹따",
+        "romanization": "meoktta",
+        "meaningVi": "ăn",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": "Chia lịch sự 먹어요 nối âm thành [머거요]; 먹습니다 [먹씀니다]."
+      }
+    ],
+    "examples": [
+      {
+        "text": "한국어를 같이 공부해요.",
+        "pronunciation": "한구거를 가치 공부해요.",
+        "romanization": "han-gugeoreul gachi gongbuhaeyo.",
+        "translationVi": "Chúng ta cùng nhau học tiếng Hàn nhé."
+      },
+      {
+        "text": "도와주셔서 정말 감사합니다.",
+        "pronunciation": "도와주셔서 정말 감사함니다.",
+        "romanization": "dowajusyeoseo jeongmal gamsahamnida.",
+        "translationVi": "Cảm ơn bạn rất nhiều vì đã giúp đỡ."
+      },
+      {
+        "text": "작년에 이 학교에 입학했어요.",
+        "pronunciation": "장녀네 이 학꾜에 이파캐써요.",
+        "romanization": "jangnyeone i hakkyoe ipakaesseoyo.",
+        "translationVi": "Năm ngoái tôi đã nhập học ở ngôi trường này."
+      },
+      {
+        "text": "생일을 진심으로 축하해요.",
+        "pronunciation": "생이를 진시므로 추카해요.",
+        "romanization": "saengireul jinsimeuro chukahaeyo.",
+        "translationVi": "Chân thành chúc mừng sinh nhật bạn."
+      },
+      {
+        "text": "시간이 있으면 연락하세요.",
+        "pronunciation": "시가니 이쓰면 열라카세요.",
+        "romanization": "sigani isseumyeon yeollakaseyo.",
+        "translationVi": "Nếu có thời gian hãy liên lạc nhé."
+      }
+    ],
+    "tokens": [
+      "한국어를",
+      "같이",
+      "공부해요"
+    ]
+  },
+  {
+    "slug": "topik-1-chao-hoi",
+    "title": "TOPIK 1 · Chào hỏi & Giới thiệu bản thân",
+    "track": "topik",
+    "level": "1",
+    "objective": "Chào hỏi lịch sự, giới thiệu tên, quốc tịch và nghề nghiệp bằng cấu trúc N은/는 N입니다.",
+    "grammar": "Cấu trúc câu tiếng Hàn luôn theo trật tự Chủ ngữ – Tân ngữ – Động từ (SOV). Tiểu từ chủ đề 은 (sau danh từ có Batchim) / 는 (không có Batchim). Đuôi 입니다 [임니다] dùng khi giới thiệu trang trọng; 이에요/예요 lịch sự thân mật.",
+    "words": [
+      {
+        "hangul": "안녕하세요",
+        "hanja": "安寧",
+        "sinoVi": "An ninh",
+        "pronunciation": "안녕하세요",
+        "romanization": "annyeonghaseyo",
+        "meaningVi": "xin chào (lịch sự)",
+        "pos": "Lời giao tiếp",
+        "irregular": "",
+        "politeness": "lịch sự",
+        "usageNote": ""
+      },
+      {
+        "hangul": "저",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "저",
+        "romanization": "jeo",
+        "meaningVi": "tôi (khiêm nhường)",
+        "pos": "Đại từ",
+        "irregular": "",
+        "politeness": "kính ngữ",
+        "usageNote": "Dùng 저 (저는/제가) khi nói với người lớn tuổi hoặc mới quen."
+      },
+      {
+        "hangul": "이름",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "이름",
+        "romanization": "ireum",
+        "meaningVi": "tên",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "베트남",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "베트남",
+        "romanization": "beteunam",
+        "meaningVi": "Việt Nam",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "사람",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "사람",
+        "romanization": "saram",
+        "meaningVi": "người",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "학생",
+        "hanja": "學生",
+        "sinoVi": "Học sinh",
+        "pronunciation": "학쌩",
+        "romanization": "hakssaeng",
+        "meaningVi": "học sinh, sinh viên",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "선생님",
+        "hanja": "先生",
+        "sinoVi": "Tiên sinh",
+        "pronunciation": "선생님",
+        "romanization": "seonsaengnim",
+        "meaningVi": "giáo viên, thầy/cô",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "kính ngữ",
+        "usageNote": ""
+      },
+      {
+        "hangul": "반갑다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "반갑따",
+        "romanization": "ban-gaptta",
+        "meaningVi": "vui mừng (khi gặp gỡ)",
+        "pos": "Tính từ",
+        "irregular": "ㅂ",
+        "politeness": "",
+        "usageNote": "Bất quy tắc ㅂ: 반갑습니다 [반갑씀니다] / 반가워요."
+      },
+      {
+        "hangul": "만나다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "만나다",
+        "romanization": "mannada",
+        "meaningVi": "gặp gỡ",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "공부하다",
+        "hanja": "工夫",
+        "sinoVi": "Công phu",
+        "pronunciation": "공부하다",
+        "romanization": "gongbuhada",
+        "meaningVi": "học tập",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "안녕하세요, 저는 민수입니다.",
+        "pronunciation": "안녕하세요, 저는 민수임니다.",
+        "romanization": "annyeonghaseyo, jeoneun minsuimnida.",
+        "translationVi": "Xin chào, tôi là Minsu."
+      },
+      {
+        "text": "안녕하세요, 저는 베트남 사람입니다.",
+        "pronunciation": "안녕하세요, 저는 베트남 사라밈니다.",
+        "romanization": "annyeonghaseyo, jeoneun beteunam saramimnida.",
+        "translationVi": "Xin chào, tôi là người Việt Nam."
+      },
+      {
+        "text": "만나서 정말 반갑습니다.",
+        "pronunciation": "만나서 정말 반갑씀니다.",
+        "romanization": "mannaseo jeongmal ban-gapsseumnida.",
+        "translationVi": "Rất vui được gặp bạn."
+      },
+      {
+        "text": "저는 대학교에서 한국어를 공부합니다.",
+        "pronunciation": "저는 대학꾜에서 한구거를 공부함니다.",
+        "romanization": "jeoneun daehakkyoeseo han-gugeoreul gongbuhamnida.",
+        "translationVi": "Tôi học tiếng Hàn ở trường đại học."
+      },
+      {
+        "text": "이름이 무엇입니까?",
+        "pronunciation": "이르미 무어심니까?",
+        "romanization": "ireumi mueosimnikka?",
+        "translationVi": "Tên của bạn là gì ạ?"
+      }
+    ],
+    "tokens": [
+      "저는",
+      "베트남",
+      "사람입니다"
+    ]
+  },
+  {
+    "slug": "topik-1-thoi-gian",
+    "title": "TOPIK 1 · Thời gian, Ngày tháng & Lịch trình",
+    "track": "topik",
+    "level": "1",
+    "objective": "Hỏi và nói giờ giấc, phân biệt số Thuần Hàn (giờ) với số Hán–Hàn (phút) và tiểu từ thời gian 에.",
+    "grammar": "Nói giờ dùng số Thuần Hàn (한 시, 두 시, 세 시...), nói phút dùng số Hán–Hàn (십 분, 삼십 분). Đặt tiểu từ 에 ngay sau mốc thời gian cụ thể (아홉 시에), nhưng KHÔNG dùng 에 sau 오늘 (hôm nay), 내일 (ngày mai), 어제 (hôm qua).",
+    "words": [
+      {
+        "hangul": "오늘",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "오늘",
+        "romanization": "oneul",
+        "meaningVi": "hôm nay",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "내일",
+        "hanja": "來日",
+        "sinoVi": "Lai nhật",
+        "pronunciation": "내일",
+        "romanization": "naeil",
+        "meaningVi": "ngày mai",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "어제",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "어제",
+        "romanization": "eoje",
+        "meaningVi": "hôm qua",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "시간",
+        "hanja": "時間",
+        "sinoVi": "Thời gian",
+        "pronunciation": "시간",
+        "romanization": "sigan",
+        "meaningVi": "thời gian, tiếng đồng hồ",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "아침",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "아침",
+        "romanization": "achim",
+        "meaningVi": "buổi sáng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "점심",
+        "hanja": "點心",
+        "sinoVi": "Điểm tâm",
+        "pronunciation": "점심",
+        "romanization": "jeomsim",
+        "meaningVi": "buổi trưa, bữa trưa",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "저녁",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "저녁",
+        "romanization": "jeonyeok",
+        "meaningVi": "buổi tối, bữa tối",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "지금",
+        "hanja": "只今",
+        "sinoVi": "Chỉ kim",
+        "pronunciation": "지금",
+        "romanization": "jigeum",
+        "meaningVi": "bây giờ",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "매일",
+        "hanja": "每日",
+        "sinoVi": "Mỗi nhật",
+        "pronunciation": "매일",
+        "romanization": "maeil",
+        "meaningVi": "mỗi ngày",
+        "pos": "Phó từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "일어나다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "이러나다",
+        "romanization": "ireonada",
+        "meaningVi": "thức dậy",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "지금 몇 시예요?",
+        "pronunciation": "지금 멷 시예요?",
+        "romanization": "jigeum myeot siyeyo?",
+        "translationVi": "Bây giờ là mấy giờ rồi?"
+      },
+      {
+        "text": "지금 아침 여덟 시 삼십 분이에요.",
+        "pronunciation": "지금 아침 여덜 시 삼십 부니에요.",
+        "romanization": "jigeum achim yeodeol si samsip bunieyo.",
+        "translationVi": "Bây giờ là 8 giờ 30 phút sáng."
+      },
+      {
+        "text": "매일 몇 시에 일어나요?",
+        "pronunciation": "매일 멷 시에 이러나요?",
+        "romanization": "maeil myeot sie ireonayo?",
+        "translationVi": "Mỗi ngày bạn thức dậy lúc mấy giờ?"
+      },
+      {
+        "text": "저는 일곱 시에 일어나서 학교에 가요.",
+        "pronunciation": "저는 일곱 시에 이러나서 학꾜에 가요.",
+        "romanization": "jeoneun ilgop sie ireonaseo hakkyoe gayo.",
+        "translationVi": "Tôi dậy lúc 7 giờ rồi đi học."
+      },
+      {
+        "text": "내일 점심에 시간이 있어요?",
+        "pronunciation": "내일 점시메 시가니 이써요?",
+        "romanization": "naeil jeomsime sigani isseoyo?",
+        "translationVi": "Trưa mai bạn có thời gian không?"
+      }
+    ],
+    "tokens": [
+      "매일",
+      "일곱 시에",
+      "일어나요"
+    ]
+  },
+  {
+    "slug": "topik-2-mua-sam",
+    "title": "TOPIK 2 · Mua sắm, Giá cả & Yêu cầu lịch sự",
+    "track": "topik",
+    "level": "2",
+    "objective": "Hỏi giá tiền, so sánh đắt rẻ và nhờ bán hàng bằng đuôi -주세요, đơn vị đếm 개/명/병.",
+    "grammar": "Dùng N을/를 주세요 để yêu cầu lịch sự ('Cho tôi...'). Khi đếm đồ vật thường dùng danh từ đơn vị đi sau số Thuần Hàn: 사과 두 개 (2 quả táo), 물 한 병 (1 chai nước). Giá tiền luôn dùng số Hán–Hàn + 원 (won).",
+    "words": [
+      {
+        "hangul": "얼마",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "얼마",
+        "romanization": "eolma",
+        "meaningVi": "bao nhiêu (giá tiền)",
+        "pos": "Đại từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "비싸다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "비싸다",
+        "romanization": "bissada",
+        "meaningVi": "đắt tiền",
+        "pos": "Tính từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "싸다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "싸다",
+        "romanization": "ssada",
+        "meaningVi": "rẻ tiền / đóng gói",
+        "pos": "Tính từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "사다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "사다",
+        "romanization": "sada",
+        "meaningVi": "mua",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "주다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "주다",
+        "romanization": "juda",
+        "meaningVi": "cho, đưa",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "돈",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "돈",
+        "romanization": "don",
+        "meaningVi": "tiền",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "카드",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "카드",
+        "romanization": "kadeu",
+        "meaningVi": "thẻ (ngân hàng)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "영수증",
+        "hanja": "領收證",
+        "sinoVi": "Lĩnh thu chứng",
+        "pronunciation": "영수증",
+        "romanization": "yeongsujeung",
+        "meaningVi": "hóa đơn, biên lai",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "사과",
+        "hanja": "沙果",
+        "sinoVi": "Sa quả",
+        "pronunciation": "사과",
+        "romanization": "sagwa",
+        "meaningVi": "quả táo / lời xin lỗi",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "깎다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "깍따",
+        "romanization": "kkaktta",
+        "meaningVi": "bớt giá, gọt",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": "Batchim ㄲ nối âm thành 깎아 [까까]."
+      }
+    ],
+    "examples": [
+      {
+        "text": "이 사과는 얼마예요?",
+        "pronunciation": "이 사과는 얼마예요?",
+        "romanization": "i sagwaneun eolmayeyo?",
+        "translationVi": "Táo này bao nhiêu tiền ạ?"
+      },
+      {
+        "text": "한 개에 이천 원이에요.",
+        "pronunciation": "한 개에 이천 워니에요.",
+        "romanization": "han gaee icheon wonieyo.",
+        "translationVi": "Một quả 2.000 won ạ."
+      },
+      {
+        "text": "조금 비싸네요. 좀 깎아 주세요.",
+        "pronunciation": "조금 비싸네요. 좀 까까 주세요.",
+        "romanization": "jogeum bissaneyo. jom kkakka juseyo.",
+        "translationVi": "Hơi đắt nhỉ. Bớt giá cho tôi một chút nhé."
+      },
+      {
+        "text": "네, 사과 세 개에 오천 원으로 드릴게요.",
+        "pronunciation": "네, 사과 세 개에 오천 워느로 드릴게요.",
+        "romanization": "ne, sagwa se gaee ocheon woneuro deurilgeyo.",
+        "translationVi": "Vâng, 3 quả táo tôi tính 5.000 won cho bạn nhé."
+      },
+      {
+        "text": "카드로 계산하고 영수증 주세요.",
+        "pronunciation": "카드로 계산하고 영수증 주세요.",
+        "romanization": "kadeuro gyesanhago yeongsujeung juseyo.",
+        "translationVi": "Tôi thanh toán bằng thẻ, cho tôi xin hóa đơn nhé."
+      }
+    ],
+    "tokens": [
+      "이",
+      "사과는",
+      "얼마예요"
+    ]
+  },
+  {
+    "slug": "topik-2-giao-thong",
+    "title": "TOPIK 2 · Giao thông, Phương hướng & Hỏi đường",
+    "track": "topik",
+    "level": "2",
+    "objective": "Hỏi đường đi, chỉ phương hướng bằng -(으)로 và mô tả lộ trình bằng tàu điện ngầm, xe buýt.",
+    "grammar": "Tiểu từ phương hướng/phương tiện: (으)로 — dùng 로 sau nguyên âm hoặc Batchim ㄹ (지하철로, 버스로), dùng 으로 sau các Batchim khác (오른쪽으로). Dùng -에서 ~까지 để chỉ khoảng cách 'từ... đến...'.",
+    "words": [
+      {
+        "hangul": "지하철",
+        "hanja": "地下鐵",
+        "sinoVi": "Địa hạ thiết",
+        "pronunciation": "지하철",
+        "romanization": "jihacheol",
+        "meaningVi": "tàu điện ngầm",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "버스",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "버스",
+        "romanization": "beoseu",
+        "meaningVi": "xe buýt",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "역",
+        "hanja": "驛",
+        "sinoVi": "Dịch",
+        "pronunciation": "역",
+        "romanization": "yeok",
+        "meaningVi": "nhà ga",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "길",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "길",
+        "romanization": "gil",
+        "meaningVi": "con đường",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "오른쪽",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "오른쪽",
+        "romanization": "oreunjjok",
+        "meaningVi": "bên phải",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "왼쪽",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "왼쪽",
+        "romanization": "oenjjok",
+        "meaningVi": "bên trái",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "직진",
+        "hanja": "直進",
+        "sinoVi": "Trực tiến",
+        "pronunciation": "직찐",
+        "romanization": "jikjjin",
+        "meaningVi": "đi thẳng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm: ㄱ + ㅈ → [직찐]."
+      },
+      {
+        "hangul": "내리다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "내리다",
+        "romanization": "naerida",
+        "meaningVi": "xuống xe / rơi xuống",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "갈아타다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "가라타다",
+        "romanization": "garatada",
+        "meaningVi": "chuyển tuyến xe/tàu",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "가깝다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "가깝따",
+        "romanization": "gakkaptta",
+        "meaningVi": "gần",
+        "pos": "Tính từ",
+        "irregular": "ㅂ",
+        "politeness": "",
+        "usageNote": "Bất quy tắc ㅂ: 가까워요."
+      }
+    ],
+    "examples": [
+      {
+        "text": "실례지만 지하철역이 어디에 있어요?",
+        "pronunciation": "실례지만 지하처려기 어디에 이써요?",
+        "romanization": "sillyejiman jihacheoryeogi eodie isseoyo?",
+        "translationVi": "Xin lỗi, ga tàu điện ngầm ở đâu vậy ạ?"
+      },
+      {
+        "text": "여기서 직진하다가 오른쪽으로 가세요.",
+        "pronunciation": "여기서 직찐하다가 오른쪼그로 가세요.",
+        "romanization": "yeogiseo jikjjinhadaga oreunjjogeuro gaseyo.",
+        "translationVi": "Từ đây bạn đi thẳng rồi rẽ sang bên phải nhé."
+      },
+      {
+        "text": "회사까지 버스로 얼마나 걸려요?",
+        "pronunciation": "회사까지 버스로 얼마나 걸려요?",
+        "romanization": "hoesakkaji beoseuro eolmana geollyeoyo?",
+        "translationVi": "Đi xe buýt đến công ty mất bao lâu?"
+      },
+      {
+        "text": "삼십 분쯤 걸리고 시청역에서 내려요.",
+        "pronunciation": "삼십 분쯤 걸리고 시청여게서 내려요.",
+        "romanization": "samsip bunjjeum geolligo sicheongyeogeseo naeryeoyo.",
+        "translationVi": "Mất khoảng 30 phút và xuống ở ga Tòa thị chính."
+      },
+      {
+        "text": "집에서 역이 아주 가까워요.",
+        "pronunciation": "지베서 여기 아주 가까워요.",
+        "romanization": "jibeseo yeogi aju gakkawoyo.",
+        "translationVi": "Từ nhà đến nhà ga rất gần."
+      }
+    ],
+    "tokens": [
+      "여기서",
+      "오른쪽으로",
+      "가세요"
+    ]
+  },
+  {
+    "slug": "topik-3-ke-hoach",
+    "title": "TOPIK 3 · Kế hoạch, Du lịch & Dự định",
+    "track": "topik",
+    "level": "3",
+    "objective": "Trình bày dự định cá nhân với -(으)려고 하다 và đặt phòng, sắp xếp lịch trình du lịch.",
+    "grammar": "Động từ + -(으)려고 하다 diễn tả ý định/kế hoạch ('định làm...'): 가려고 해요 (định đi), 먹으려고 해요 (định ăn). Kết hợp -(으)ㄹ 거예요 để nói về kế hoạch chắc chắn trong tương lai.",
+    "words": [
+      {
+        "hangul": "여행",
+        "hanja": "旅行",
+        "sinoVi": "Lữ hành",
+        "pronunciation": "여행",
+        "romanization": "yeohaeng",
+        "meaningVi": "du lịch, chuyến đi",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "계획",
+        "hanja": "計劃",
+        "sinoVi": "Kế hoạch",
+        "pronunciation": "계획",
+        "romanization": "gyehoek",
+        "meaningVi": "kế hoạch",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "예약",
+        "hanja": "豫約",
+        "sinoVi": "Dự ước",
+        "pronunciation": "예약",
+        "romanization": "yeyak",
+        "meaningVi": "sự đặt trước",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "준비하다",
+        "hanja": "準備",
+        "sinoVi": "Chuẩn bị",
+        "pronunciation": "준비하다",
+        "romanization": "junbihada",
+        "meaningVi": "chuẩn bị",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "출발하다",
+        "hanja": "出發",
+        "sinoVi": "Xuất phát",
+        "pronunciation": "출발하다",
+        "romanization": "chulbalhada",
+        "meaningVi": "khởi hành, xuất phát",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "도착하다",
+        "hanja": "到着",
+        "sinoVi": "Đáo trước",
+        "pronunciation": "도차카다",
+        "romanization": "dochakada",
+        "meaningVi": "đến nơi",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": "Bật hơi hóa ㄱ+ㅎ → [도차카다]."
+      },
+      {
+        "hangul": "숙소",
+        "hanja": "宿所",
+        "sinoVi": "Túc sở",
+        "pronunciation": "숙쏘",
+        "romanization": "suksso",
+        "meaningVi": "chỗ ở, nơi lưu trú",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm: ㄱ+ㅅ → [숙쏘]."
+      },
+      {
+        "hangul": "공항",
+        "hanja": "空港",
+        "sinoVi": "Không cảng",
+        "pronunciation": "공항",
+        "romanization": "gonghang",
+        "meaningVi": "sân bay",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "여권",
+        "hanja": "旅券",
+        "sinoVi": "Lữ khoán",
+        "pronunciation": "여권",
+        "romanization": "yeogwon",
+        "meaningVi": "hộ chiếu",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "추천하다",
+        "hanja": "推薦",
+        "sinoVi": "Thôi tiến",
+        "pronunciation": "추천하다",
+        "romanization": "chucheonhada",
+        "meaningVi": "giới thiệu, đề xuất",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "이번 휴가에 부산으로 여행을 가려고 해요.",
+        "pronunciation": "이번 휴가에 부사느로 여행을 가려고 해요.",
+        "romanization": "ibeon hyugae busaneuro yeohaengeul garyeogo haeyo.",
+        "translationVi": "Kỳ nghỉ này tôi định đi du lịch Busan."
+      },
+      {
+        "text": "숙소와 기차표는 미리 예약했어요?",
+        "pronunciation": "숙쏘와 기차표는 미리 예야캐써요?",
+        "romanization": "sukssowa gichapyoneun miri yeyakaesseoyo?",
+        "translationVi": "Bạn đã đặt trước chỗ ở và vé tàu chưa?"
+      },
+      {
+        "text": "네, 어제 저녁에 다 준비했어요.",
+        "pronunciation": "네, 어제 저녀게 다 준비해써요.",
+        "romanization": "ne, eoje jeonyeoge da junbihaesseoyo.",
+        "translationVi": "Rồi, tối hôm qua tôi đã chuẩn bị xong hết."
+      },
+      {
+        "text": "맛있는 식당을 하나 추천해 주세요.",
+        "pronunciation": "마신는 식땅을 하나 추천해 주세요.",
+        "romanization": "masinneun sikttangeul hana chucheonhae juseyo.",
+        "translationVi": "Hãy giới thiệu cho tôi một quán ăn ngon nhé."
+      },
+      {
+        "text": "공항에 출발하기 전에 여권을 꼭 확인하세요.",
+        "pronunciation": "공항에 출발하기 저네 여궈늘 꼭 화긴하세요.",
+        "romanization": "gonghange chulbalhagi jeone yeogwoneul kkok hwaginhaseyo.",
+        "translationVi": "Trước khi ra sân bay hãy nhớ kiểm tra hộ chiếu."
+      }
+    ],
+    "tokens": [
+      "부산으로",
+      "여행을",
+      "가려고",
+      "해요"
+    ]
+  },
+  {
+    "slug": "topik-3-suc-khoe",
+    "title": "TOPIK 3 · Sức khỏe, Bệnh viện & Lời khuyên",
+    "track": "topik",
+    "level": "3",
+    "objective": "Mô tả triệu chứng bệnh, hiểu chỉ dẫn bác sĩ và dùng cấu trúc bắt buộc -아/어야 하다.",
+    "grammar": "Cấu trúc -아/어야 하다 (hoặc 되다) diễn tả nghĩa vụ 'phải làm gì' (약을 먹어야 해요). Cấu trúc -지 마세요 dùng để khuyên ngăn lịch sự ('xin đừng...').",
+    "words": [
+      {
+        "hangul": "병원",
+        "hanja": "病院",
+        "sinoVi": "Bệnh viện",
+        "pronunciation": "병원",
+        "romanization": "byeongwon",
+        "meaningVi": "bệnh viện",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "약국",
+        "hanja": "藥局",
+        "sinoVi": "Dược cục",
+        "pronunciation": "약꾹",
+        "romanization": "yakkuk",
+        "meaningVi": "hiệu thuốc",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm: ㄱ+ㄱ → [약꾹]."
+      },
+      {
+        "hangul": "감기",
+        "hanja": "感氣",
+        "sinoVi": "Cảm khí",
+        "pronunciation": "감기",
+        "romanization": "gamgi",
+        "meaningVi": "cảm cúm",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "아프다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "아프다",
+        "romanization": "apeuda",
+        "meaningVi": "đau, ốm",
+        "pos": "Tính từ",
+        "irregular": "으",
+        "politeness": "",
+        "usageNote": "Bất quy tắc ㅡ: 아파요."
+      },
+      {
+        "hangul": "열",
+        "hanja": "熱",
+        "sinoVi": "Nhiệt",
+        "pronunciation": "열",
+        "romanization": "yeol",
+        "meaningVi": "cơn sốt, nhiệt độ",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "기침",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "기침",
+        "romanization": "gichim",
+        "meaningVi": "ho, cơn ho",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "쉬다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "쉬다",
+        "romanization": "swida",
+        "meaningVi": "nghỉ ngơi",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "처방전",
+        "hanja": "處方箋",
+        "sinoVi": "Xử phương tiên",
+        "pronunciation": "처방전",
+        "romanization": "cheobangjeon",
+        "meaningVi": "đơn thuốc",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "건강",
+        "hanja": "健康",
+        "sinoVi": "Kiện khang",
+        "pronunciation": "건강",
+        "romanization": "geon-gang",
+        "meaningVi": "sức khỏe",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "운동하다",
+        "hanja": "運動",
+        "sinoVi": "Vận động",
+        "pronunciation": "운동하다",
+        "romanization": "undonghada",
+        "meaningVi": "tập thể dục",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "어디가 불편해서 오셨어요?",
+        "pronunciation": "어디가 불편해서 오셔써요?",
+        "romanization": "eodiga bulpyeonhaeseo osyeosseoyo?",
+        "translationVi": "Bạn thấy không khỏe ở đâu nên đến khám vậy?"
+      },
+      {
+        "text": "어제부터 열이 나고 기침이 심해요.",
+        "pronunciation": "어제부터 여리 나고 기치미 심해요.",
+        "romanization": "eojebuteo yeori nago gichimi simhaeyo.",
+        "translationVi": "Từ hôm qua tôi bị sốt và ho nặng lắm."
+      },
+      {
+        "text": "감기니까 처방전을 가지고 약국에 가세요.",
+        "pronunciation": "감기니까 처방저늘 가지고 약꾸게 가세요.",
+        "romanization": "gamginikka cheobangjeoneul gajigo yakkuge gaseyo.",
+        "translationVi": "Bị cảm cúm rồi nên bạn cầm đơn thuốc ra hiệu thuốc nhé."
+      },
+      {
+        "text": "약을 먹고 며칠 푹 쉬어야 해요.",
+        "pronunciation": "야글 먹꼬 며칠 푹 쉬어야 해요.",
+        "romanization": "yageul meokko myeochil puk swieoya haeyo.",
+        "translationVi": "Bạn phải uống thuốc và nghỉ ngơi thật tốt vài ngày."
+      },
+      {
+        "text": "건강을 위해 매일 꾸준히 운동해요.",
+        "pronunciation": "건강을 위해 매일 꾸준히 운동해요.",
+        "romanization": "geon-gangeul wihae maeil kkujunhi undonghaeyo.",
+        "translationVi": "Tôi tập thể dục đều đặn mỗi ngày vì sức khỏe."
+      }
+    ],
+    "tokens": [
+      "약을",
+      "먹고",
+      "푹",
+      "쉬어야",
+      "해요"
+    ]
+  },
+  {
+    "slug": "topik-4-van-hoa",
+    "title": "TOPIK 4 · Văn hóa, Kính ngữ & So sánh",
+    "track": "topik",
+    "level": "4",
+    "objective": "Thảo luận khác biệt văn hóa Hàn–Việt, sử dụng -에 비해 (so với) và -게 되다 (trở nên).",
+    "grammar": "N에 비해(서) dùng để so sánh hai đối tượng ('so với...'). V-게 되다 diễn tả sự thay đổi trạng thái do hoàn cảnh bên ngoài hoặc quá trình dài ('trở nên / dần dần trở thành').",
+    "words": [
+      {
+        "hangul": "문화",
+        "hanja": "文化",
+        "sinoVi": "Văn hóa",
+        "pronunciation": "문화",
+        "romanization": "munhwa",
+        "meaningVi": "văn hóa",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "전통",
+        "hanja": "傳統",
+        "sinoVi": "Truyền thống",
+        "pronunciation": "전통",
+        "romanization": "jeontong",
+        "meaningVi": "truyền thống",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "예절",
+        "hanja": "禮節",
+        "sinoVi": "Lễ tiết",
+        "pronunciation": "예절",
+        "romanization": "yejeol",
+        "meaningVi": "lễ nghi, phép lịch sự",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "명절",
+        "hanja": "名節",
+        "sinoVi": "Danh tiết",
+        "pronunciation": "명절",
+        "romanization": "myeongjeol",
+        "meaningVi": "ngày lễ truyền thống (Tết/Trung thu)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "경험",
+        "hanja": "經驗",
+        "sinoVi": "Kinh nghiệm",
+        "pronunciation": "경험",
+        "romanization": "gyeongheom",
+        "meaningVi": "kinh nghiệm, trải nghiệm",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "차이",
+        "hanja": "差異",
+        "sinoVi": "Sai dị",
+        "pronunciation": "차이",
+        "romanization": "chai",
+        "meaningVi": "sự khác biệt",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "존댓말",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "존댄말",
+        "romanization": "jondaenmal",
+        "meaningVi": "kính ngữ, lời nói lịch sự",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "반말",
+        "hanja": "半말",
+        "sinoVi": "Bán ngữ",
+        "pronunciation": "반말",
+        "romanization": "banmal",
+        "meaningVi": "lối nói thân mật (trống không)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "어울리다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "어울리다",
+        "romanization": "eoullida",
+        "meaningVi": "phù hợp, hòa hợp",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "익숙하다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "익쑤카다",
+        "romanization": "ikssukada",
+        "meaningVi": "quen thuộc, thành thạo",
+        "pos": "Tính từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": "Bật hơi hóa ㄱ+ㅎ → [익쑤카다]."
+      }
+    ],
+    "examples": [
+      {
+        "text": "한국은 베트남에 비해 존댓말 체계가 세분화되어 있어요.",
+        "pronunciation": "한구근 베트나메 비해 존댄말 체계가 세분화되어 이써요.",
+        "romanization": "han-gugeun beteuname bihae jondaenmal chegyega sebunhwadoeeo isseoyo.",
+        "translationVi": "So với Việt Nam, Hàn Quốc có hệ thống kính ngữ phân tầng rất chi tiết."
+      },
+      {
+        "text": "처음에는 어려웠지만 점점 익숙해지게 되었어요.",
+        "pronunciation": "처으메는 어려웓찌만 점점 익쑤캐지게 되어써요.",
+        "romanization": "cheoeumeneun eoryeowotjjiman jeomjeom ikssukaejige doeeosseoyo.",
+        "translationVi": "Ban đầu tuy khó nhưng dần dần tôi đã quen rồi."
+      },
+      {
+        "text": "명절 예절에는 두 나라가 비슷한 점도 많아요.",
+        "pronunciation": "명절 예저레는 두 나라가 비슫한 점도 마나요.",
+        "romanization": "myeongjeol yejeoreneun du naraga biseuthan jeomdo manayo.",
+        "translationVi": "Về lễ nghi ngày Tết, hai nước cũng có nhiều điểm tương đồng."
+      },
+      {
+        "text": "다양한 문화 경험이 서로를 이해하는 데 도움이 돼요.",
+        "pronunciation": "다양한 문화 경허미 서로를 이해하는 데 도우미 돼요.",
+        "romanization": "dayanghan munhwa gyeongheomi seororeul ihaehaneun de doumi dwaeyo.",
+        "translationVi": "Trải nghiệm văn hóa đa dạng giúp ích cho việc hiểu nhau hơn."
+      },
+      {
+        "text": "친한 친구 사이에서는 반말을 써도 괜찮아요.",
+        "pronunciation": "친한 친구 사이에서는 반마를 써도 괜차나요.",
+        "romanization": "chinhan chin-gu saieseoneun banmareul sseodo gwaenchanayo.",
+        "translationVi": "Giữa bạn bè thân thiết dùng lối nói thân mật cũng không sao."
+      }
+    ],
+    "tokens": [
+      "다양한",
+      "문화",
+      "경험이",
+      "도움이",
+      "돼요"
+    ]
+  },
+  {
+    "slug": "topik-4-nguyen-nhan",
+    "title": "TOPIK 4 · Tin tức, Nguyên nhân & Giải pháp",
+    "track": "topik",
+    "level": "4",
+    "objective": "Đọc hiểu bản tin ngắn TOPIK II, diễn đạt nguyên nhân – kết quả bằng -기 때문에 và -(으)ㄴ 결과.",
+    "grammar": "Động/Tính từ + -기 때문에 nhấn mạnh nguyên nhân khách quan (văn viết dùng N 때문에). -(으)ㄴ 결과 nối hành động với kết quả thu được ('kết quả của việc...').",
+    "words": [
+      {
+        "hangul": "영향",
+        "hanja": "影響",
+        "sinoVi": "Ảnh hưởng",
+        "pronunciation": "영향",
+        "romanization": "yeonghyang",
+        "meaningVi": "sự ảnh hưởng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "원인",
+        "hanja": "原因",
+        "sinoVi": "Nguyên nhân",
+        "pronunciation": "워닌",
+        "romanization": "wonin",
+        "meaningVi": "nguyên nhân",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "결과",
+        "hanja": "結果",
+        "sinoVi": "Kết quả",
+        "pronunciation": "결과",
+        "romanization": "gyeolgwa",
+        "meaningVi": "kết quả",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "해결하다",
+        "hanja": "解決",
+        "sinoVi": "Giải quyết",
+        "pronunciation": "해결하다",
+        "romanization": "haegyeolhada",
+        "meaningVi": "giải quyết",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "증가하다",
+        "hanja": "增加",
+        "sinoVi": "Tăng gia",
+        "pronunciation": "증가하다",
+        "romanization": "jeunggahada",
+        "meaningVi": "tăng lên",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "감소하다",
+        "hanja": "減少",
+        "sinoVi": "Giảm thiểu",
+        "pronunciation": "감소하다",
+        "romanization": "gamsohada",
+        "meaningVi": "giảm xuống",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "변화",
+        "hanja": "變化",
+        "sinoVi": "Biến hóa",
+        "pronunciation": "변화",
+        "romanization": "byeonhwa",
+        "meaningVi": "sự thay đổi, biến đổi",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "중요하다",
+        "hanja": "重要",
+        "sinoVi": "Trọng yếu",
+        "pronunciation": "중요하다",
+        "romanization": "jungyohada",
+        "meaningVi": "quan trọng",
+        "pos": "Tính từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "필요하다",
+        "hanja": "必要",
+        "sinoVi": "Tất yếu",
+        "pronunciation": "피료하다",
+        "romanization": "piryohada",
+        "meaningVi": "cần thiết",
+        "pos": "Tính từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "조사하다",
+        "hanja": "調査",
+        "sinoVi": "Điều tra",
+        "pronunciation": "조사하다",
+        "romanization": "josahada",
+        "meaningVi": "điều tra, khảo sát",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "기후 변화 때문에 농산물 가격이 크게 증가했어요.",
+        "pronunciation": "기후 변화 때무네 농산물 가겨기 크게 증가해써요.",
+        "romanization": "gihu byeonhwa ttaemune nongsanmul gagyeogi keuge jeunggahaesseoyo.",
+        "translationVi": "Do biến đổi khí hậu nên giá nông sản đã tăng mạnh."
+      },
+      {
+        "text": "정확한 원인을 먼저 조사해야 문제를 해결할 수 있어요.",
+        "pronunciation": "정화칸 워니늘 먼저 조사해야 문제를 해결할 수 이써요.",
+        "romanization": "jeonghwakan wonineul meonjeo josahaeya munjereul haegyeolhal su isseoyo.",
+        "translationVi": "Phải điều tra rõ nguyên nhân trước thì mới giải quyết được vấn đề."
+      },
+      {
+        "text": "꾸준히 노력한 결과 좋은 성적을 받았어요.",
+        "pronunciation": "꾸준히 노려칸 결과 조은 성저글 바다써요.",
+        "romanization": "kkujunhi noryeokan gyeolgwa joeun seongjeogeul badasseoyo.",
+        "translationVi": "Kết quả của việc nỗ lực bền bỉ là tôi đã đạt điểm cao."
+      },
+      {
+        "text": "온라인 쇼핑이 늘면서 오프라인 방문객이 감소했어요.",
+        "pronunciation": "올라인 쇼핑이 늘면서 오프라인 방문개기 감소해써요.",
+        "romanization": "ollain syopingi neulmyeonseo opeurain bangmun-gaegi gamsohaesseoyo.",
+        "translationVi": "Khi mua sắm trực tuyến tăng lên thì khách đến trực tiếp giảm đi."
+      },
+      {
+        "text": "이런 변화가 일상생활에 큰 영향을 미쳐요.",
+        "pronunciation": "이런 변화가 일상생화레 큰 영향을 미쳐요.",
+        "romanization": "ireon byeonhwaga ilsangsaenghware keun yeonghyangeul michyeoyo.",
+        "translationVi": "Sự thay đổi này gây ảnh hưởng lớn đến đời sống hàng ngày."
+      }
+    ],
+    "tokens": [
+      "정확한",
+      "원인을",
+      "먼저",
+      "조사해야",
+      "해요"
+    ]
+  },
+  {
+    "slug": "topik-5-kinh-te",
+    "title": "TOPIK 5 · Kinh tế, Tiêu dùng & Môi trường",
+    "track": "topik",
+    "level": "5",
+    "objective": "Phân tích hai mặt của vấn đề kinh tế – môi trường với -는 반면 và viết đoạn nghị luận TOPIK 53–54.",
+    "grammar": "V-는 반면(에) / A-(으)ㄴ 반면(에) đối chiếu hai khía cạnh trái ngược ('trong khi mặt này... thì mặt kia...'). Rất hay xuất hiện trong câu đọc hiểu và bài viết biểu đồ TOPIK II.",
+    "words": [
+      {
+        "hangul": "경제",
+        "hanja": "經濟",
+        "sinoVi": "Kinh tế",
+        "pronunciation": "경제",
+        "romanization": "gyeongje",
+        "meaningVi": "kinh tế",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "환경",
+        "hanja": "環境",
+        "sinoVi": "Hoàn cảnh",
+        "pronunciation": "환경",
+        "romanization": "hwan-gyeong",
+        "meaningVi": "môi trường",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "소비",
+        "hanja": "消費",
+        "sinoVi": "Tiêu phí",
+        "pronunciation": "소비",
+        "romanization": "sobi",
+        "meaningVi": "sự tiêu dùng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "절약하다",
+        "hanja": "節約",
+        "sinoVi": "Tiết ước",
+        "pronunciation": "저랴카다",
+        "romanization": "jeoryakada",
+        "meaningVi": "tiết kiệm",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": "Bật hơi hóa ㄱ+ㅎ → [저랴카다]."
+      },
+      {
+        "hangul": "정책",
+        "hanja": "政策",
+        "sinoVi": "Chính sách",
+        "pronunciation": "정책",
+        "romanization": "jeongchaek",
+        "meaningVi": "chính sách",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "재활용",
+        "hanja": "再活用",
+        "sinoVi": "Tái hoạt dụng",
+        "pronunciation": "재화룡",
+        "romanization": "jaehwaryong",
+        "meaningVi": "tái chế",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "오염",
+        "hanja": "汚染",
+        "sinoVi": "Ô nhiễm",
+        "pronunciation": "오염",
+        "romanization": "oyeom",
+        "meaningVi": "sự ô nhiễm",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "발전하다",
+        "hanja": "發展",
+        "sinoVi": "Phát triển",
+        "pronunciation": "발전하다",
+        "romanization": "baljeonhada",
+        "meaningVi": "phát triển",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "투자",
+        "hanja": "投資",
+        "sinoVi": "Đầu tư",
+        "pronunciation": "투자",
+        "romanization": "tuja",
+        "meaningVi": "sự đầu tư",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "지속",
+        "hanja": "持續",
+        "sinoVi": "Trì tục",
+        "pronunciation": "지속",
+        "romanization": "jisok",
+        "meaningVi": "sự duy trì bền vững",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "산업이 빠르게 발전하는 반면 환경 오염이 심각해졌다.",
+        "pronunciation": "사너비 빠르게 발전하는 반면 환경 오여미 심가캐젿따.",
+        "romanization": "saneobi ppareuge baljeonhaneun banmyeon hwan-gyeong oyeomi simgakaejyeotta.",
+        "translationVi": "Trong khi công nghiệp phát triển nhanh chóng thì ô nhiễm môi trường lại trở nên nghiêm trọng."
+      },
+      {
+        "text": "정부는 재활용률을 높이기 위해 새로운 정책을 시행했다.",
+        "pronunciation": "정부는 재화룡뉴를 노피기 위해 새로운 정채글 시행핻따.",
+        "romanization": "jeongbuneun jaehwaryongnyureul nopigi wihae saeroun jeongchaegeul sihaenghaetta.",
+        "translationVi": "Chính phủ đã thi hành chính sách mới nhằm nâng cao tỷ lệ tái chế."
+      },
+      {
+        "text": "에너지를 절약하는 소비 습관이 지속 가능한 경제의 핵심이다.",
+        "pronunciation": "에너지를 저랴카는 소비 습꽈니 지속 가능한 경제의 핵씨미다.",
+        "romanization": "eneojireul jeoryakaneun sobi seupkkwani jisok ganeunghan gyeongjeui haekssimida.",
+        "translationVi": "Thói quen tiêu dùng tiết kiệm năng lượng là cốt lõi của kinh tế bền vững."
+      },
+      {
+        "text": "친환경 기술에 대한 투자가 매년 늘어나고 있다.",
+        "pronunciation": "친환경 기수레 대한 투자가 매년 느러나고 읻따.",
+        "romanization": "chinhwan-gyeong gisure daehan tujaga maenyeon neureonago itta.",
+        "translationVi": "Đầu tư vào công nghệ thân thiện môi trường đang tăng lên mỗi năm."
+      },
+      {
+        "text": "장기적인 관점에서 환경 보호와 경제 성장을 함께 고려해야 한다.",
+        "pronunciation": "장기저긴 관저메서 환경 보호와 경제 성장을 함께 고려해야 한다.",
+        "romanization": "janggijeogin gwanjeomeseo hwan-gyeong bohowa gyeongje seongjangeul hamkke goryeohaeya handa.",
+        "translationVi": "Xét từ góc độ dài hạn, cần cân nhắc đồng thời bảo vệ môi trường và tăng trưởng kinh tế."
+      }
+    ],
+    "tokens": [
+      "친환경",
+      "기술에",
+      "대한",
+      "투자가",
+      "늘어나고",
+      "있다"
+    ]
+  },
+  {
+    "slug": "topik-5-tranh-luan",
+    "title": "TOPIK 5 · Lập luận, Quan điểm & Phân tích",
+    "track": "topik",
+    "level": "5",
+    "objective": "Trình bày luận điểm học thuật khách quan bằng -다는 점에서 và -(으)ㄹ 필요가 있다.",
+    "grammar": "-다는 점에서 nêu rõ khía cạnh làm căn cứ đánh giá ('xét ở điểm là...'). Văn viết học thuật TOPIK II sử dụng đuôi trần thuật văn bản -는다/ㄴ다/다 thay cho -아요/어요.",
+    "words": [
+      {
+        "hangul": "주장",
+        "hanja": "主張",
+        "sinoVi": "Chủ trương",
+        "pronunciation": "주장",
+        "romanization": "jujang",
+        "meaningVi": "luận điểm, chủ trương",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "근거",
+        "hanja": "根據",
+        "sinoVi": "Căn cứ",
+        "pronunciation": "근거",
+        "romanization": "geun-geo",
+        "meaningVi": "căn cứ, bằng chứng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "의견",
+        "hanja": "意見",
+        "sinoVi": "Ý kiến",
+        "pronunciation": "의견",
+        "romanization": "uigyeon",
+        "meaningVi": "ý kiến",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "찬성하다",
+        "hanja": "贊成",
+        "sinoVi": "Tán thành",
+        "pronunciation": "찬성하다",
+        "romanization": "chanseonghada",
+        "meaningVi": "tán thành, ủng hộ",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "반대하다",
+        "hanja": "反對",
+        "sinoVi": "Phản đối",
+        "pronunciation": "반대하다",
+        "romanization": "bandaehada",
+        "meaningVi": "phản đối",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "객관적",
+        "hanja": "客觀的",
+        "sinoVi": "Khách quan đích",
+        "pronunciation": "객꽌적",
+        "romanization": "gaekkwanjeok",
+        "meaningVi": "mang tính khách quan",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm ㄱ+ㄱ → [객꽌적]."
+      },
+      {
+        "hangul": "분석하다",
+        "hanja": "分析",
+        "sinoVi": "Phân tích",
+        "pronunciation": "분서카다",
+        "romanization": "bunseokada",
+        "meaningVi": "phân tích",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "관점",
+        "hanja": "觀點",
+        "sinoVi": "Quan điểm",
+        "pronunciation": "관점",
+        "romanization": "gwanjeom",
+        "meaningVi": "góc nhìn, quan điểm",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "설득하다",
+        "hanja": "說得",
+        "sinoVi": "Thuyết đắc",
+        "pronunciation": "설드카다",
+        "romanization": "seoldeukada",
+        "meaningVi": "thuyết phục",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "한계",
+        "hanja": "限界",
+        "sinoVi": "Hạn giới",
+        "pronunciation": "한계",
+        "romanization": "han-gye",
+        "meaningVi": "giới hạn, hạn chế",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "이 주장은 객관적인 근거가 부족하다는 점에서 한계가 있다.",
+        "pronunciation": "이 주장은 객꽌저긴 근거가 부조카다는 저메서 한계가 읻따.",
+        "romanization": "i jujangeun gaekkwanjeogin geun-geoga bujokadaneun jeomeseo han-gyega itta.",
+        "translationVi": "Luận điểm này có hạn chế xét ở điểm thiếu căn cứ khách quan."
+      },
+      {
+        "text": "다른 관점에서 자료를 다시 분석할 필요가 있다.",
+        "pronunciation": "다른 관저메서 자료를 다시 분서칼 피료가 읻따.",
+        "romanization": "dareun gwanjeomeseo jaryoreul dasi bunseokal piryoga itta.",
+        "translationVi": "Cần phải phân tích lại dữ liệu từ một góc nhìn khác."
+      },
+      {
+        "text": "찬성 의견과 반대 의견을 모두 균형 있게 살펴보았다.",
+        "pronunciation": "찬성 의견과 반대 의겨늘 모두 균형 읻께 살펴보앋따.",
+        "romanization": "chanseong uigyeon-gwa bandae uigyeoneul modu gyunhyeong itkke salpyeoboatta.",
+        "translationVi": "Tôi đã xem xét cân bằng cả ý kiến tán thành lẫn phản đối."
+      },
+      {
+        "text": "명확한 통계로 청중을 설득하는 것이 효과적이다.",
+        "pronunciation": "명화칸 통계로 청중을 설드카는 거시 효과저기다.",
+        "romanization": "myeonghwakan tonggyero cheongjungeul seoldeukaneun geosi hyogwajeogida.",
+        "translationVi": "Thuyết phục người nghe bằng số liệu thống kê rõ ràng rất hiệu quả."
+      },
+      {
+        "text": "서로의 의견을 존중하면서 토론을 이어 나갔다.",
+        "pronunciation": "서로의 의겨늘 존중하면서 토로늘 이어 나갇따.",
+        "romanization": "seoroui uigyeoneul jonjunghamyeonseo toroneul ieo nagatta.",
+        "translationVi": "Mọi người tiếp tục cuộc thảo luận trong sự tôn trọng ý kiến của nhau."
+      }
+    ],
+    "tokens": [
+      "다른",
+      "관점에서",
+      "자료를",
+      "분석할",
+      "필요가",
+      "있다"
+    ]
+  },
+  {
+    "slug": "topik-6-chuyen-luan",
+    "title": "TOPIK 6 · Chuyên luận Xã hội & Đổi mới",
+    "track": "topik",
+    "level": "6",
+    "objective": "Đọc hiểu xã luận cấp cao về nhân khẩu học, phúc lợi xã hội với -(으)ㄹ 뿐만 아니라.",
+    "grammar": "-(으)ㄹ 뿐만 아니라 liệt kê bổ sung nhấn mạnh ('không những... mà còn...'). Kết hợp với động từ Hán–Hàn cao cấp (모색하다 tìm tòi giải pháp, 대응하다 ứng phó) tạo sắc thái học thuật chuẩn TOPIK 6.",
+    "words": [
+      {
+        "hangul": "고령화",
+        "hanja": "高齡化",
+        "sinoVi": "Cao linh hóa",
+        "pronunciation": "고령화",
+        "romanization": "goryeonghwa",
+        "meaningVi": "sự già hóa dân số",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "저출산",
+        "hanja": "低出産",
+        "sinoVi": "Đê xuất sản",
+        "pronunciation": "저출산",
+        "romanization": "jeochulsan",
+        "meaningVi": "tỷ lệ sinh thấp",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "복지",
+        "hanja": "福祉",
+        "sinoVi": "Phúc chỉ",
+        "pronunciation": "복찌",
+        "romanization": "bokjji",
+        "meaningVi": "phúc lợi xã hội",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm ㄱ+ㅈ → [복찌]."
+      },
+      {
+        "hangul": "격차",
+        "hanja": "隔差",
+        "sinoVi": "Cách sai",
+        "pronunciation": "격차",
+        "romanization": "gyeokcha",
+        "meaningVi": "khoảng cách chênh lệch",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "대응하다",
+        "hanja": "對應",
+        "sinoVi": "Đối ứng",
+        "pronunciation": "대응하다",
+        "romanization": "daeeunghada",
+        "meaningVi": "ứng phó, đối ứng",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "구조적",
+        "hanja": "構造的",
+        "sinoVi": "Cấu tạo đích",
+        "pronunciation": "구조적",
+        "romanization": "gujojeok",
+        "meaningVi": "mang tính cơ cấu",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "혁신",
+        "hanja": "革新",
+        "sinoVi": "Cách tân",
+        "pronunciation": "혁씬",
+        "romanization": "hyeokssin",
+        "meaningVi": "sự đổi mới sáng tạo",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm ㄱ+ㅅ → [혁씬]."
+      },
+      {
+        "hangul": "제도",
+        "hanja": "制度",
+        "sinoVi": "Chế độ",
+        "pronunciation": "제도",
+        "romanization": "jedo",
+        "meaningVi": "chế độ, thể chế",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "공공",
+        "hanja": "公共",
+        "sinoVi": "Công cộng",
+        "pronunciation": "공공",
+        "romanization": "gonggong",
+        "meaningVi": "công cộng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "모색하다",
+        "hanja": "摸索",
+        "sinoVi": "Mô sách",
+        "pronunciation": "모새카다",
+        "romanization": "mosaekada",
+        "meaningVi": "tìm tòi, kiếm tìm phương án",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "저출산과 고령화는 노동 시장뿐만 아니라 복지 제도에도 부담을 준다.",
+        "pronunciation": "저출산과 고령화는 노동 시장뿐만 아니라 복찌 제도에도 부다믈 준다.",
+        "romanization": "jeochulsan-gwa goryeonghwaneun nodong sijangppunman anira bokjji jedoedo budameul junda.",
+        "translationVi": "Tỷ lệ sinh thấp và già hóa dân số không chỉ tạo áp lực lên thị trường lao động mà còn lên hệ thống phúc lợi."
+      },
+      {
+        "text": "소득 격차를 줄이기 위한 구조적 대책을 모색해야 한다.",
+        "pronunciation": "소득 격차를 주리기 위한 구조적 대채글 모새캐야 한다.",
+        "romanization": "sodeuk gyeokchareul jurigi wihan gujojeok daechaegeul mosaekaeya handa.",
+        "translationVi": "Cần tìm tòi các biện pháp mang tính cơ cấu nhằm thu hẹp khoảng cách thu nhập."
+      },
+      {
+        "text": "공공 서비스의 디지털 혁신이 시민의 편의를 크게 높였다.",
+        "pronunciation": "공공 서비스의 디지털 혁씨니 시미늬 펴늬를 크게 노펻따.",
+        "romanization": "gonggong seobiseuui dijiteol hyeokssini siminui pyeonuireul keuge nopyeotta.",
+        "translationVi": "Đổi mới số trong dịch vụ công đã nâng cao đáng kể sự thuận tiện cho người dân."
+      },
+      {
+        "text": "급변하는 국제 정세에 유연하게 대응하는 역량이 중요하다.",
+        "pronunciation": "급뼌하는 국쩨 정세에 유연하게 대응하는 영냥이 중요하다.",
+        "romanization": "geuppyeonhaneun gukjje jeongsee yuyeonhage daeeunghaneun yeongnyangi jungyohada.",
+        "translationVi": "Năng lực ứng phó linh hoạt trước tình hình quốc tế biến động nhanh rất quan trọng."
+      },
+      {
+        "text": "세대 간 상생을 위한 제도적 기반이 마련되고 있다.",
+        "pronunciation": "세대 간 상생을 위한 제도적 기바니 마련되고 읻따.",
+        "romanization": "sedae gan sangsaengeul wihan jedojeok gibani maryeondoego itta.",
+        "translationVi": "Nền tảng thể chế cho sự cộng sinh giữa các thế hệ đang được thiết lập."
+      }
+    ],
+    "tokens": [
+      "구조적",
+      "대책을",
+      "모색해야",
+      "한다"
+    ]
+  },
+  {
+    "slug": "topik-6-thanh-ngu",
+    "title": "TOPIK 6 · Ngôn ngữ Báo chí & Thành ngữ (사자성어)",
+    "track": "topik",
+    "level": "6",
+    "objective": "Hiểu nhanh thành ngữ Hán–Hàn bốn chữ (사자성어) siêu dễ nhớ qua âm Hán–Việt và cụm từ báo chí.",
+    "grammar": "Thành ngữ 4 chữ (사자성어) trong đề thi TOPIK 6 gần như trùng khít 100% âm Hán–Việt! Ví dụ: 일석이조 = Nhất thạch nhị điểu (Một mũi tên trúng hai đích), 역지사지 = Dịch địa tư chi (Đặt mình vào vị trí người khác).",
+    "words": [
+      {
+        "hangul": "일석이조",
+        "hanja": "一石二鳥",
+        "sinoVi": "Nhất thạch nhị điểu",
+        "pronunciation": "일서기조",
+        "romanization": "ilseogijo",
+        "meaningVi": "một công đôi việc",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm ㄹ+ㅅ và nối âm ㄱ+이 → [일써기조]."
+      },
+      {
+        "hangul": "역지사지",
+        "hanja": "易地思之",
+        "sinoVi": "Dịch địa tư chi",
+        "pronunciation": "역찌사지",
+        "romanization": "yeokjjisaji",
+        "meaningVi": "đặt mình vào vị trí người khác",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm ㄱ+ㅈ → [역찌사지]."
+      },
+      {
+        "hangul": "설상가상",
+        "hanja": "雪上加霜",
+        "sinoVi": "Tuyết thượng gia sương",
+        "pronunciation": "설상가상",
+        "romanization": "seolsanggasang",
+        "meaningVi": "họa vô đơn chí, càng thêm tệ",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "자업자득",
+        "hanja": "自業自得",
+        "sinoVi": "Tự nghiệp tự đắc",
+        "pronunciation": "자업짜득",
+        "romanization": "jaeopjjadeuk",
+        "meaningVi": "tự làm tự chịu",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "동문서답",
+        "hanja": "東問西答",
+        "sinoVi": "Đông vấn tây đáp",
+        "pronunciation": "동문서답",
+        "romanization": "dongmunseodap",
+        "meaningVi": "hỏi một đằng trả lời một nẻo",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "보도하다",
+        "hanja": "報道",
+        "sinoVi": "Báo đạo",
+        "pronunciation": "보도하다",
+        "romanization": "bodohada",
+        "meaningVi": "đưa tin, tường thuật",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "논란",
+        "hanja": "論難",
+        "sinoVi": "Luận nạn",
+        "pronunciation": "놀란",
+        "romanization": "nollan",
+        "meaningVi": "tranh cãi, lùm xùm",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Nhũ âm hóa ㄴ+ㄹ → [놀란]."
+      },
+      {
+        "hangul": "추세",
+        "hanja": "趨勢",
+        "sinoVi": "Xu thế",
+        "pronunciation": "추세",
+        "romanization": "chuse",
+        "meaningVi": "xu hướng, xu thế",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "시사하다",
+        "hanja": "示唆",
+        "sinoVi": "Thị toả",
+        "pronunciation": "시사하다",
+        "romanization": "sisahada",
+        "meaningVi": "gợi mở, hàm ý cho thấy",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "전망",
+        "hanja": "展望",
+        "sinoVi": "Triển vọng",
+        "pronunciation": "전망",
+        "romanization": "jeonmang",
+        "meaningVi": "triển vọng, dự báo",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "자전거로 출근하면 건강도 챙기고 교통비도 아끼니 일석이조다.",
+        "pronunciation": "자전거로 출근하면 건강도 챙기고 교통비도 아끼니 일서기조다.",
+        "romanization": "jajeon-georo chulgeunhamyeon geon-gangdo chaenggigo gyotongbido akkini ilseogijoda.",
+        "translationVi": "Đi làm bằng xe đạp vừa giữ sức khỏe vừa tiết kiệm tiền xe, đúng là một công đôi việc."
+      },
+      {
+        "text": "갈등을 풀려면 먼저 역지사지의 태도가 필요하다.",
+        "pronunciation": "갈등을 풀려면 먼저 역찌사지의 태도가 피료하다.",
+        "romanization": "galdeungeul pullyeomyeon meonjeo yeokjjisajiui taedoga piryohada.",
+        "translationVi": "Muốn hóa giải mâu thuẫn trước hết cần thái độ đặt mình vào vị trí đối phương."
+      },
+      {
+        "text": "이번 조사 결과는 새로운 소비 추세를 분명하게 시사한다.",
+        "pronunciation": "이번 조사 결과는 새로운 소비 추세를 분명하게 시사한다.",
+        "romanization": "ibeon josa gyeolgwaneun saeroun sobi chusereul bunmyeonghage sisahanda.",
+        "translationVi": "Kết quả khảo sát lần này cho thấy rõ xu thế tiêu dùng mới."
+      },
+      {
+        "text": "언론이 새 법안을 둘러싼 논란을 집중 보도했다.",
+        "pronunciation": "얼로니 새 버바늘 둘러싼 놀라늘 집쭝 보도핻따.",
+        "romanization": "eolloni sae beobaneul dulleossan nollaneul jipjjung bodohaetta.",
+        "translationVi": "Báo chí đã tập trung đưa tin về cuộc tranh cãi xoay quanh dự luật mới."
+      },
+      {
+        "text": "전문가들은 하반기 수출 전망을 밝게 보고 있다.",
+        "pronunciation": "전문가드른 하반기 수출 전망을 박께 보고 읻따.",
+        "romanization": "jeonmun-gadeureun haban-gi suchul jeonmangeul bakke bogo itta.",
+        "translationVi": "Các chuyên gia đang nhìn nhận lạc quan về triển vọng xuất khẩu nửa cuối năm."
+      }
+    ],
+    "tokens": [
+      "먼저",
+      "역지사지의",
+      "태도가",
+      "필요하다"
+    ]
+  },
+  {
+    "slug": "doi-song-quan-an",
+    "title": "Đời sống 1: Quán ăn Hàn Quốc & Gọi món",
+    "track": "daily",
+    "level": "",
+    "objective": "Gọi món ăn Hàn Quốc, diễn tả sở thích ăn uống với -고 싶어요 và hỏi thanh toán tại quán.",
+    "grammar": "Động từ + -고 싶어요 diễn tả mong muốn của bản thân ('tôi muốn...'). Với ngôi thứ 3 dùng -고 싶어해요. Ở quán ăn Hàn, dùng 여기요! (cho gọi món với ạ!) và 물 좀 주세요 (cho tôi xin chút nước).",
+    "words": [
+      {
+        "hangul": "식당",
+        "hanja": "食堂",
+        "sinoVi": "Thực đường",
+        "pronunciation": "식땅",
+        "romanization": "sikttang",
+        "meaningVi": "quán ăn, nhà hàng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm ㄱ+ㄷ → [식땅]."
+      },
+      {
+        "hangul": "메뉴",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "메뉴",
+        "romanization": "menyu",
+        "meaningVi": "thực đơn",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "김치찌개",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "김치찌개",
+        "romanization": "gimchijjigae",
+        "meaningVi": "canh kim chi hầm",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "비빔밥",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "비빔밥",
+        "romanization": "bibimbap",
+        "meaningVi": "cơm trộn Hàn Quốc",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "맵다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "맵따",
+        "romanization": "maeptta",
+        "meaningVi": "cay",
+        "pos": "Tính từ",
+        "irregular": "ㅂ",
+        "politeness": "",
+        "usageNote": "Bất quy tắc ㅂ: 매워요."
+      },
+      {
+        "hangul": "맛있다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "마싣따",
+        "romanization": "masitta",
+        "meaningVi": "ngon miệng",
+        "pos": "Tính từ",
+        "irregular": "regular",
+        "politeness": "",
+        "usageNote": "Đọc là [마딛따] hoặc [마싣따]."
+      },
+      {
+        "hangul": "주문하다",
+        "hanja": "注文",
+        "sinoVi": "Chú văn",
+        "pronunciation": "주문하다",
+        "romanization": "jumunhada",
+        "meaningVi": "gọi món, đặt hàng",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "숟가락",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "숟까락",
+        "romanization": "sutkkarak",
+        "meaningVi": "cái thìa, muỗng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "반찬",
+        "hanja": "飯饌",
+        "sinoVi": "Phạn soạn",
+        "pronunciation": "반찬",
+        "romanization": "banchan",
+        "meaningVi": "món ăn kèm (panchan)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "계산하다",
+        "hanja": "計算",
+        "sinoVi": "Kế toán",
+        "pronunciation": "계산하다",
+        "romanization": "gyesanhada",
+        "meaningVi": "tính tiền, thanh toán",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "여기요, 주문할게요. 김치찌개 하나 주세요.",
+        "pronunciation": "여기요, 주문할게요. 김치찌개 하나 주세요.",
+        "romanization": "yeogiyo, jumunhalgeyo. gimchijjigae hana juseyo.",
+        "translationVi": "Cho gọi món với ạ. Cho tôi một canh kim chi."
+      },
+      {
+        "text": "김치찌개가 많이 매워요?",
+        "pronunciation": "김치찌개가 마니 매워요?",
+        "romanization": "gimchijjigaega mani maewoyo?",
+        "translationVi": "Canh kim chi có cay lắm không ạ?"
+      },
+      {
+        "text": "조금 맵지만 아주 맛있어요. 비빔밥도 드실래요?",
+        "pronunciation": "조금 맵찌만 아주 마시써요. 비빔밥또 드실래요?",
+        "romanization": "jogeum maepjjiman aju masisseoyo. bibimbaptto deusillaeyo?",
+        "translationVi": "Hơi cay một chút nhưng rất ngon. Bạn có muốn dùng thêm cơm trộn không?"
+      },
+      {
+        "text": "네, 비빔밥 하나하고 반찬 좀 더 주세요.",
+        "pronunciation": "네, 비빔밥 하나하고 반찬 좀 더 주세요.",
+        "romanization": "ne, bibimbap hanahago banchan jom deo juseyo.",
+        "translationVi": "Vâng, cho thêm một cơm trộn và ít món ăn kèm nữa ạ."
+      },
+      {
+        "text": "잘 먹었습니다. 여기서 계산할게요.",
+        "pronunciation": "잘 머걷씀니다. 여기서 계산할게요.",
+        "romanization": "jal meogeotsseumnida. yeogiseo gyesanhalgeyo.",
+        "translationVi": "Cảm ơn vì bữa ăn ngon. Tôi thanh toán ở đây nhé."
+      }
+    ],
+    "tokens": [
+      "김치찌개",
+      "하나",
+      "주세요"
+    ]
+  },
+  {
+    "slug": "doi-song-gia-dinh",
+    "title": "Đời sống 2: Gia đình, Xưng hô & Kính ngữ",
+    "track": "daily",
+    "level": "",
+    "objective": "Phân biệt xưng hô theo giới tính người nói (형/오빠, 누나/언니) và dùng kính ngữ chủ ngữ -(으)세요.",
+    "grammar": "Nam gọi anh/chị là 형/누나; Nữ gọi anh/chị là 오빠/언니. Khi nói về ông bà, bố mẹ hoặc người lớn tuổi, dùng tiểu từ chủ ngữ 께서 và động từ kính ngữ đặc biệt: 계시다 (ở), 드시다 (ăn/uống), 주무시다 (ngủ).",
+    "words": [
+      {
+        "hangul": "가족",
+        "hanja": "家族",
+        "sinoVi": "Gia tộc",
+        "pronunciation": "가족",
+        "romanization": "gajok",
+        "meaningVi": "gia đình",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "부모님",
+        "hanja": "父母",
+        "sinoVi": "Phụ mẫu",
+        "pronunciation": "부모님",
+        "romanization": "bumonim",
+        "meaningVi": "bố mẹ (kính ngữ)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "kính ngữ",
+        "usageNote": ""
+      },
+      {
+        "hangul": "아버지",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "아버지",
+        "romanization": "abeoji",
+        "meaningVi": "bố, cha",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "형",
+        "hanja": "兄",
+        "sinoVi": "Huynh",
+        "pronunciation": "형",
+        "romanization": "hyeong",
+        "meaningVi": "anh trai (nam gọi)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "누나",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "누나",
+        "romanization": "nuna",
+        "meaningVi": "chị gái (nam gọi)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "오빠",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "오빠",
+        "romanization": "oppa",
+        "meaningVi": "anh trai (nữ gọi)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "언니",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "언니",
+        "romanization": "eonni",
+        "meaningVi": "chị gái (nữ gọi)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "동생",
+        "hanja": "同生",
+        "sinoVi": "Đồng sinh",
+        "pronunciation": "동생",
+        "romanization": "dongsaeng",
+        "meaningVi": "em trai / em gái",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "계시다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "계시다",
+        "romanization": "gyesida",
+        "meaningVi": "ở, có mặt (kính ngữ của 있다)",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "kính ngữ",
+        "usageNote": ""
+      },
+      {
+        "hangul": "드시다",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "드시다",
+        "romanization": "deusida",
+        "meaningVi": "ăn, uống (kính ngữ của 먹다)",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "kính ngữ",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "가족이 모두 몇 명이에요?",
+        "pronunciation": "가조기 모두 멷 명이에요?",
+        "romanization": "gajogi modu myeot myeongieyo?",
+        "translationVi": "Gia đình bạn tổng cộng có mấy người?"
+      },
+      {
+        "text": "부모님하고 저하고 동생, 모두 네 명이에요.",
+        "pronunciation": "부모님하고 저하고 동생, 모두 네 명이에요.",
+        "romanization": "bumonimhago jeohago dongsaeng, modu ne myeongieyo.",
+        "translationVi": "Có bố mẹ, tôi và em, tổng cộng 4 người."
+      },
+      {
+        "text": "부모님은 지금 베트남에 계세요.",
+        "pronunciation": "부모니믄 지금 베트나메 계세요.",
+        "romanization": "bumonimeun jigeum beteuname gyeseyo.",
+        "translationVi": "Bố mẹ tôi hiện đang ở Việt Nam ạ."
+      },
+      {
+        "text": "주말마다 부모님께 전화를 드려요.",
+        "pronunciation": "주말마다 부모님께 전화를 드려요.",
+        "romanization": "jumalmada bumonimkke jeonhwareul deuryeoyo.",
+        "translationVi": "Cuối tuần nào tôi cũng gọi điện cho bố mẹ."
+      },
+      {
+        "text": "아버지께서 과일을 드시고 계세요.",
+        "pronunciation": "아버지께서 과이를 드시고 계세요.",
+        "romanization": "abeojikkeseo gwaireul deusigo gyeseyo.",
+        "translationVi": "Bố tôi đang dùng hoa quả ạ."
+      }
+    ],
+    "tokens": [
+      "부모님은",
+      "지금",
+      "베트남에",
+      "계세요"
+    ]
+  },
+  {
+    "slug": "doi-song-nha-o",
+    "title": "Đời sống 3: Thuê nhà, Tiện ích & Phân loại rác",
+    "track": "daily",
+    "level": "",
+    "objective": "Hiểu hợp đồng thuê nhà Hàn Quốc (월세/보증금), báo hỏng thiết bị và quy tắc phân loại rác.",
+    "grammar": "Ở Hàn Quốc, tiền thuê nhà gồm 보증금 (tiền đặt cọc) và 월세 (tiền thuê hàng tháng). Phân loại rác tái chế (분리수거) là quy định bắt buộc tại các khu dân cư.",
+    "words": [
+      {
+        "hangul": "집",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "집",
+        "romanization": "jip",
+        "meaningVi": "ngôi nhà",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "월세",
+        "hanja": "月貰",
+        "sinoVi": "Nguyệt thế",
+        "pronunciation": "월세",
+        "romanization": "wolse",
+        "meaningVi": "tiền thuê nhà hàng tháng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "보증금",
+        "hanja": "保證金",
+        "sinoVi": "Bảo chứng kim",
+        "pronunciation": "보증금",
+        "romanization": "bojeunggeum",
+        "meaningVi": "tiền đặt cọc nhà",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "계약",
+        "hanja": "契約",
+        "sinoVi": "Khế ước",
+        "pronunciation": "계약",
+        "romanization": "gyeyak",
+        "meaningVi": "hợp đồng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "쓰레기",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "쓰레기",
+        "romanization": "sseuregi",
+        "meaningVi": "rác thải",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "분리수거",
+        "hanja": "分離收去",
+        "sinoVi": "Phân ly thu khứ",
+        "pronunciation": "불리수거",
+        "romanization": "bullisugeo",
+        "meaningVi": "phân loại rác tái chế",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Nhũ âm hóa ㄴ+ㄹ → [불리수거]."
+      },
+      {
+        "hangul": "세탁기",
+        "hanja": "洗濯機",
+        "sinoVi": "Tẩy trạc cơ",
+        "pronunciation": "세탁끼",
+        "romanization": "setakki",
+        "meaningVi": "máy giặt",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm ㄱ+ㄱ → [세탁끼]."
+      },
+      {
+        "hangul": "에어컨",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "에어컨",
+        "romanization": "eeokeon",
+        "meaningVi": "máy điều hòa",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "관리비",
+        "hanja": "管理費",
+        "sinoVi": "Quản lý phí",
+        "pronunciation": "괄리비",
+        "romanization": "gwallibi",
+        "meaningVi": "phí quản lý tòa nhà",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Nhũ âm hóa ㄴ+ㄹ → [괄리비]."
+      },
+      {
+        "hangul": "이사하다",
+        "hanja": "移徙",
+        "sinoVi": "Di tỷ",
+        "pronunciation": "이사하다",
+        "romanization": "isahada",
+        "meaningVi": "chuyển nhà",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "이 원룸은 보증금과 월세가 얼마예요?",
+        "pronunciation": "이 월루믄 보증금과 월세가 얼마예요?",
+        "romanization": "i wollumeun bojeunggeumgwa wolsega eolmayeyo?",
+        "translationVi": "Phòng studio này tiền cọc và tiền thuê hàng tháng bao nhiêu ạ?"
+      },
+      {
+        "text": "보증금 오백만 원에 월세 오십만 원이고 관리비는 별도예요.",
+        "pronunciation": "보증금 오뱅만 워네 월세 오심만 워니고 괄리비는 별도예요.",
+        "romanization": "bojeunggeum obaengman wone wolse osimman wonigo gwallibineun byeoldoyeyo.",
+        "translationVi": "Cọc 5 triệu won, thuê 500 nghìn won/tháng và phí quản lý tính riêng."
+      },
+      {
+        "text": "쓰레기는 꼭 분리수거해서 버려야 해요.",
+        "pronunciation": "쓰레기는 꼭 불리수거해서 버려야 해요.",
+        "romanization": "sseuregineun kkok bullisugeohaeseo beoryeoya haeyo.",
+        "translationVi": "Rác nhất định phải phân loại rồi mới vứt nhé."
+      },
+      {
+        "text": "세탁기가 갑자기 안 돌아가서 연락드렸어요.",
+        "pronunciation": "세탁끼가 갑짜기 안 도라가서 열락뜨려써요.",
+        "romanization": "setakkiga gapjjagi an doragaseo yeollaktteuryeosseoyo.",
+        "translationVi": "Máy giặt tự dưng không chạy nên tôi liên hệ báo anh/chị ạ."
+      },
+      {
+        "text": "다음 주 토요일에 새 집으로 이사해요.",
+        "pronunciation": "다음 주 토요이레 새 지브로 이사해요.",
+        "romanization": "daeum ju toyoire sae jibeuro isahaeyo.",
+        "translationVi": "Thứ Bảy tuần sau tôi chuyển sang nhà mới."
+      }
+    ],
+    "tokens": [
+      "쓰레기는",
+      "꼭",
+      "분리수거해야",
+      "해요"
+    ]
+  },
+  {
+    "slug": "van-phong-cong-so",
+    "title": "Văn phòng 1: Email, Báo cáo & Kính ngữ công sở",
+    "track": "office",
+    "level": "",
+    "objective": "Viết email công việc, trao đổi với cấp trên bằng đuôi trang trọng -습니다/ㅂ니다 và cụm nhờ vả 부탁드립니다.",
+    "grammar": "Trong công ty Hàn, luôn dùng đuôi trang trọng -습니다/ㅂ니다 và kính ngữ khiêm tốn 드리다 (dâng/gửi lên cấp trên): 확인 부탁드립니다 (kính nhờ anh/chị xác nhận), 수고하셨습니다 (anh/chị đã vất vả rồi).",
+    "words": [
+      {
+        "hangul": "회사",
+        "hanja": "會社",
+        "sinoVi": "Hội xã",
+        "pronunciation": "회사",
+        "romanization": "hoesa",
+        "meaningVi": "công ty",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "사무실",
+        "hanja": "事務室",
+        "sinoVi": "Sự vụ thất",
+        "pronunciation": "사무실",
+        "romanization": "samusil",
+        "meaningVi": "văn phòng làm việc",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "출근하다",
+        "hanja": "出勤",
+        "sinoVi": "Xuất cần",
+        "pronunciation": "출근하다",
+        "romanization": "chulgeunhada",
+        "meaningVi": "đi làm, vào ca",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "퇴근하다",
+        "hanja": "退勤",
+        "sinoVi": "Thoái cần",
+        "pronunciation": "퇴근하다",
+        "romanization": "toegeunhada",
+        "meaningVi": "tan làm",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "이메일",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "이메일",
+        "romanization": "imeil",
+        "meaningVi": "thư điện tử (email)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "첨부하다",
+        "hanja": "添附",
+        "sinoVi": "Thiêm phụ",
+        "pronunciation": "첨부하다",
+        "romanization": "cheombuhada",
+        "meaningVi": "đính kèm tệp",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "확인하다",
+        "hanja": "確認",
+        "sinoVi": "Xác nhận",
+        "pronunciation": "화긴하다",
+        "romanization": "hwaginhada",
+        "meaningVi": "kiểm tra, xác nhận",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": "Nối âm ㄱ+인 → [화긴하다]."
+      },
+      {
+        "hangul": "부탁드리다",
+        "hanja": "付託",
+        "sinoVi": "Phó thác",
+        "pronunciation": "부탁뜨리다",
+        "romanization": "butaktteurida",
+        "meaningVi": "kính nhờ (khiêm nhường)",
+        "pos": "Động từ",
+        "irregular": "regular",
+        "politeness": "kính ngữ",
+        "usageNote": ""
+      },
+      {
+        "hangul": "보고서",
+        "hanja": "報告書",
+        "sinoVi": "Báo cáo thư",
+        "pronunciation": "보고서",
+        "romanization": "bogoseo",
+        "meaningVi": "bản báo cáo",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "결재",
+        "hanja": "決裁",
+        "sinoVi": "Quyết tài",
+        "pronunciation": "결재",
+        "romanization": "gyeoljae",
+        "meaningVi": "phê duyệt, ký duyệt",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "팀장님, 주간 보고서를 이메일로 첨부해 드렸습니다.",
+        "pronunciation": "팀장님, 주간 보고서를 이메일로 첨부해 드렫씀니다.",
+        "romanization": "timjangnim, jugan bogoseoreul imeillo cheombuhae deuryeotsseumnida.",
+        "translationVi": "Trưởng nhóm ơi, tôi đã đính kèm báo cáo tuần qua email gửi anh ạ."
+      },
+      {
+        "text": "확인 후 결재 부탁드립니다.",
+        "pronunciation": "화긴 후 결재 부탁뜨림니다.",
+        "romanization": "hwagin hu gyeoljae butaktteurimnida.",
+        "translationVi": "Kính nhờ anh xem qua và phê duyệt giúp tôi ạ."
+      },
+      {
+        "text": "네, 잘 받았습니다. 오후 두 시까지 검토하겠습니다.",
+        "pronunciation": "네, 잘 바닫씀니다. 오후 두 시까지 검토하겓씀니다.",
+        "romanization": "ne, jal badatsseumnida. ohu du sikkaji geomtohagetsseumnida.",
+        "translationVi": "Vâng, tôi đã nhận được. Tôi sẽ rà soát trước 2 giờ chiều."
+      },
+      {
+        "text": "오늘도 수고 많으셨습니다. 먼저 퇴근하겠습니다.",
+        "pronunciation": "오늘도 수고 마느셛씀니다. 먼저 퇴근하겓씀니다.",
+        "romanization": "oneuldo sugo maneusyeotsseumnida. meonjeo toegeunhagetsseumnida.",
+        "translationVi": "Hôm nay mọi người đã vất vả rồi ạ. Tôi xin phép về trước ạ."
+      },
+      {
+        "text": "내일은 아홉 시 전까지 사무실로 출근하세요.",
+        "pronunciation": "내이른 아홉 시 전까지 사무실로 출근하세요.",
+        "romanization": "naeireun ahop si jeonkkaji samusillo chulgeunhaseyo.",
+        "translationVi": "Ngày mai bạn hãy có mặt ở văn phòng trước 9 giờ nhé."
+      }
+    ],
+    "tokens": [
+      "보고서를",
+      "이메일로",
+      "첨부해",
+      "드렸습니다"
+    ]
+  },
+  {
+    "slug": "van-phong-hop-nhom",
+    "title": "Văn phòng 2: Họp nhóm, Tiến độ & Phỏng vấn",
+    "track": "office",
+    "level": "",
+    "objective": "Thảo luận tiến độ dự án, xử lý lịch họp và trả lời câu hỏi phỏng vấn tại doanh nghiệp Hàn Quốc.",
+    "grammar": "Cấu trúc -(으)ㄹ 수 있습니다 (có thể làm) và -기로 했습니다 (đã thống nhất/quyết định làm) rất thông dụng trong biên bản họp và báo cáo tiến độ.",
+    "words": [
+      {
+        "hangul": "회의",
+        "hanja": "會議",
+        "sinoVi": "Hội nghị",
+        "pronunciation": "회의",
+        "romanization": "hoeui",
+        "meaningVi": "cuộc họp",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "일정",
+        "hanja": "日程",
+        "sinoVi": "Nhật trình",
+        "pronunciation": "일정",
+        "romanization": "iljeong",
+        "meaningVi": "lịch trình",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm ㄹ+ㅈ → [일쩡]."
+      },
+      {
+        "hangul": "마감",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "마감",
+        "romanization": "magam",
+        "meaningVi": "hạn chót (deadline)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "담당자",
+        "hanja": "擔當者",
+        "sinoVi": "Đảm đương giả",
+        "pronunciation": "담당자",
+        "romanization": "damdangja",
+        "meaningVi": "người phụ trách",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "진행하다",
+        "hanja": "進行",
+        "sinoVi": "Tiến hành",
+        "pronunciation": "진행하다",
+        "romanization": "jinhaenghada",
+        "meaningVi": "tiến hành, triển khai",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "수정하다",
+        "hanja": "修正",
+        "sinoVi": "Tu chính",
+        "pronunciation": "수정하다",
+        "romanization": "sujeonghada",
+        "meaningVi": "chỉnh sửa",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "면접",
+        "hanja": "面接",
+        "sinoVi": "Diện tiếp",
+        "pronunciation": "면접",
+        "romanization": "myeonjeop",
+        "meaningVi": "buổi phỏng vấn",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "경력",
+        "hanja": "經歷",
+        "sinoVi": "Kinh lịch",
+        "pronunciation": "경녁",
+        "romanization": "gyeongnyeok",
+        "meaningVi": "kinh nghiệm làm việc",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Mũi hóa ㅇ+ㄹ → [경녁]."
+      },
+      {
+        "hangul": "지원하다",
+        "hanja": "志願",
+        "sinoVi": "Chí nguyện",
+        "pronunciation": "지원하다",
+        "romanization": "jiwonhada",
+        "meaningVi": "ứng tuyển / hỗ trợ",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "협력하다",
+        "hanja": "協力",
+        "sinoVi": "Hiệp lực",
+        "pronunciation": "혐녀카다",
+        "romanization": "hyeomnyeokada",
+        "meaningVi": "hợp tác, phối hợp",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": "Mũi hóa ㅂ+ㄹ → [혐녀카다]."
+      }
+    ],
+    "examples": [
+      {
+        "text": "오후 세 시에 회의실에서 일정 회의를 진행합니다.",
+        "pronunciation": "오후 세 시에 회의시레서 일정 회의를 진행함니다.",
+        "romanization": "ohu se sie hoeuisireseo iljeong hoeuireul jinhaenghamnida.",
+        "translationVi": "3 giờ chiều nay chúng ta sẽ họp lịch trình ở phòng họp."
+      },
+      {
+        "text": "자료 수정은 금요일 마감 전까지 끝낼 수 있습니다.",
+        "pronunciation": "자료 수정은 그묘일 마감 전까지 끈낼 수 읻씀니다.",
+        "romanization": "jaryo sujeongeun geumyoil magam jeonkkaji kkeunnael su itsseumnida.",
+        "translationVi": "Việc chỉnh sửa tài liệu có thể hoàn thành trước hạn chót thứ Sáu ạ."
+      },
+      {
+        "text": "이 업무의 담당자와 긴밀하게 협력하기로 했습니다.",
+        "pronunciation": "이 엄무의 담당자와 긴밀하게 혐녀카기로 핻씀니다.",
+        "romanization": "i eommuui damdangjawa ginmilhage hyeomnyeokagiro haetsseumnida.",
+        "translationVi": "Chúng tôi đã thống nhất phối hợp chặt chẽ với người phụ trách mảng này."
+      },
+      {
+        "text": "관련 경력이 있어서 이 직무에 지원했습니다.",
+        "pronunciation": "괄련 경녀기 이써서 이 징무에 지원핻씀니다.",
+        "romanization": "gwallyeon gyeongnyeogi isseoseo i jingmue jiwonhaetsseumnida.",
+        "translationVi": "Vì có kinh nghiệm liên quan nên tôi đã ứng tuyển vào vị trí này."
+      },
+      {
+        "text": "면접에 참석해 주셔서 감사합니다.",
+        "pronunciation": "면저베 참서캐 주셔서 감사함니다.",
+        "romanization": "myeonjeobe chamseokae jusyeoseo gamsahamnida.",
+        "translationVi": "Cảm ơn bạn đã đến tham dự buổi phỏng vấn."
+      }
+    ],
+    "tokens": [
+      "회의실에서",
+      "일정",
+      "회의를",
+      "진행합니다"
+    ]
+  },
+  {
+    "slug": "nha-may-ca-lam",
+    "title": "Nhà máy 1: Ca làm việc, Tăng ca & Lương EPS",
+    "track": "factory",
+    "level": "",
+    "objective": "Hiểu lịch xoay ca, tăng ca ngày/đêm, giờ nghỉ giải lao và kiểm tra bảng lương trong nhà máy Hàn Quốc.",
+    "grammar": "Cấu trúc N부터 N까지 (từ... đến...) dùng cho khung giờ làm việc. Đuôi -습니까? dùng khi hỏi xác nhận trang trọng với quản lý chuyền (반장님).",
+    "words": [
+      {
+        "hangul": "공장",
+        "hanja": "工場",
+        "sinoVi": "Công trường",
+        "pronunciation": "공장",
+        "romanization": "gongjang",
+        "meaningVi": "nhà máy, công xưởng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "근무",
+        "hanja": "勤務",
+        "sinoVi": "Cần vụ",
+        "pronunciation": "근무",
+        "romanization": "geunmu",
+        "meaningVi": "làm việc, công tác",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "교대",
+        "hanja": "交代",
+        "sinoVi": "Giao đại",
+        "pronunciation": "교대",
+        "romanization": "gyodae",
+        "meaningVi": "đổi ca, làm theo ca",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "야근",
+        "hanja": "夜勤",
+        "sinoVi": "Dạ cần",
+        "pronunciation": "야근",
+        "romanization": "yageun",
+        "meaningVi": "làm ca đêm",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "잔업",
+        "hanja": "殘業",
+        "sinoVi": "Tàn nghiệp",
+        "pronunciation": "자넙",
+        "romanization": "janeop",
+        "meaningVi": "tăng ca, làm thêm giờ",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Nối âm ㄴ+업 → [자넙]."
+      },
+      {
+        "hangul": "휴게시간",
+        "hanja": "休憩時間",
+        "sinoVi": "Hưu khế thời gian",
+        "pronunciation": "휴게시간",
+        "romanization": "hyugesigan",
+        "meaningVi": "giờ nghỉ giải lao",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "월급",
+        "hanja": "月給",
+        "sinoVi": "Nguyệt cấp",
+        "pronunciation": "월급",
+        "romanization": "wolgeup",
+        "meaningVi": "tiền lương tháng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "명세서",
+        "hanja": "明細書",
+        "sinoVi": "Minh tế thư",
+        "pronunciation": "명세서",
+        "romanization": "myeongseseo",
+        "meaningVi": "phiếu chi tiết (bảng lương)",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "계약서",
+        "hanja": "契約書",
+        "sinoVi": "Khế ước thư",
+        "pronunciation": "계약써",
+        "romanization": "gyeyaksseo",
+        "meaningVi": "bản hợp đồng lao động",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm ㄱ+ㅅ → [계약써]."
+      },
+      {
+        "hangul": "지각",
+        "hanja": "遲刻",
+        "sinoVi": "Trì khắc",
+        "pronunciation": "지각",
+        "romanization": "jigak",
+        "meaningVi": "đi làm muộn",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "반장님, 오늘 저녁에 잔업이 있습니까?",
+        "pronunciation": "반장님, 오늘 저녀게 자너비 읻씀니까?",
+        "romanization": "banjangnim, oneul jeonyeoge janeobi itsseumnikka?",
+        "translationVi": "Tổ trưởng ơi, tối nay có tăng ca không ạ?"
+      },
+      {
+        "text": "네, 주문이 많아서 두 시간 잔업해야 합니다.",
+        "pronunciation": "네, 주무니 마나서 두 시간 자너패야 함니다.",
+        "romanization": "ne, jumuni manaseo du sigan janeopaeya hamnida.",
+        "translationVi": "Có, đơn hàng nhiều nên cần tăng ca 2 tiếng."
+      },
+      {
+        "text": "다음 주부터는 주간과 야간 교대 근무를 합니다.",
+        "pronunciation": "다음 주부터는 주간과 야간 교대 근무를 함니다.",
+        "romanization": "daeum jubuteoneun jugan-gwa yagan gyodae geunmureul hamnida.",
+        "translationVi": "Từ tuần sau sẽ làm việc xoay ca ngày và ca đêm."
+      },
+      {
+        "text": "월급 명세서를 꼭 확인하고 보관하세요.",
+        "pronunciation": "월급 명세서를 꼭 화긴하고 보관하세요.",
+        "romanization": "wolgeup myeongseseoreul kkok hwaginhago bogwanhaseyo.",
+        "translationVi": "Nhất định phải kiểm tra và lưu giữ bảng lương nhé."
+      },
+      {
+        "text": "절대 지각하지 말고 휴게시간을 잘 지키세요.",
+        "pronunciation": "절대 지가카지 말고 휴게시가늘 잘 지키세요.",
+        "romanization": "jeoldae jigakaji malgo hyugesiganeul jal jikiseyo.",
+        "translationVi": "Tuyệt đối đừng đi muộn và hãy tuân thủ đúng giờ nghỉ giải lao."
+      }
+    ],
+    "tokens": [
+      "오늘",
+      "저녁에",
+      "잔업이",
+      "있습니까"
+    ]
+  },
+  {
+    "slug": "nha-may-an-toan",
+    "title": "Nhà máy 2: An toàn lao động & Thiết bị bảo hộ",
+    "track": "factory",
+    "level": "",
+    "objective": "Đọc hiểu biển cảnh báo an toàn EPS-TOPIK và sử dụng đúng đồ bảo hộ trước khi vào xưởng.",
+    "grammar": "Mệnh lệnh/cấm đoán tại xưởng: -(으)면 안 됩니다 (không được phép làm...) và 반드시 -아야 합니다 (nhất định phải...). Ví dụ: 안전모를 쓰지 않으면 안 됩니다.",
+    "words": [
+      {
+        "hangul": "안전",
+        "hanja": "安全",
+        "sinoVi": "An toàn",
+        "pronunciation": "안전",
+        "romanization": "anjeon",
+        "meaningVi": "sự an toàn",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "안전모",
+        "hanja": "安全帽",
+        "sinoVi": "An toàn mạo",
+        "pronunciation": "안전모",
+        "romanization": "anjeonmo",
+        "meaningVi": "mũ bảo hộ lao động",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "안전화",
+        "hanja": "安全靴",
+        "sinoVi": "An toàn ngoa",
+        "pronunciation": "안전화",
+        "romanization": "anjeonhwa",
+        "meaningVi": "giày bảo hộ",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "장갑",
+        "hanja": "掌匣",
+        "sinoVi": "Chưởng hạp",
+        "pronunciation": "장갑",
+        "romanization": "janggap",
+        "meaningVi": "găng tay bảo hộ",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "보호안경",
+        "hanja": "保護眼鏡",
+        "sinoVi": "Bảo hộ nhãn kính",
+        "pronunciation": "보호안경",
+        "romanization": "bohoan-gyeong",
+        "meaningVi": "kính bảo hộ",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "위험",
+        "hanja": "危險",
+        "sinoVi": "Nguy hiểm",
+        "pronunciation": "위험",
+        "romanization": "wiheom",
+        "meaningVi": "nguy hiểm",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "금지",
+        "hanja": "禁止",
+        "sinoVi": "Cấm chỉ",
+        "pronunciation": "금지",
+        "romanization": "geumji",
+        "meaningVi": "nghiêm cấm",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "주의하다",
+        "hanja": "注意",
+        "sinoVi": "Chú ý",
+        "pronunciation": "주의하다",
+        "romanization": "juuihada",
+        "meaningVi": "chú ý, cẩn thận",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "비상구",
+        "hanja": "非常口",
+        "sinoVi": "Phi thường khẩu",
+        "pronunciation": "비상구",
+        "romanization": "bisanggu",
+        "meaningVi": "lối thoát hiểm",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "소화기",
+        "hanja": "消火器",
+        "sinoVi": "Tiêu hỏa khí",
+        "pronunciation": "소화기",
+        "romanization": "sohwagi",
+        "meaningVi": "bình chữa cháy",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "작업장에 들어가기 전에 안전모와 안전화를 꼭 착용하세요.",
+        "pronunciation": "자겁짱에 드러가기 저네 안전모와 안전화를 꼭 차굥하세요.",
+        "romanization": "jageopjjange deureogagi jeone anjeonmowa anjeonhwareul kkok chagyonghaseyo.",
+        "translationVi": "Trước khi vào xưởng nhất định phải đội mũ bảo hộ và đi giày bảo hộ."
+      },
+      {
+        "text": "이 구역은 위험하니까 관계자 외 출입 금지입니다.",
+        "pronunciation": "이 구여근 위험하니까 관계자 외 추립 금지임니다.",
+        "romanization": "i guyeogeun wiheomhanikka gwan-gyeja oe churip geumjiimnida.",
+        "translationVi": "Khu vực này nguy hiểm nên cấm người không phận sự ra vào."
+      },
+      {
+        "text": "용접할 때는 반드시 보호안경과 장갑을 끼어야 합니다.",
+        "pronunciation": "용저팔 때는 반드시 보호안경과 장가블 끼어야 함니다.",
+        "romanization": "yongjeopal ttaeneun bandeusi bohoan-gyeonggwa janggabeul kkieoya hamnida.",
+        "translationVi": "Khi hàn bắt buộc phải đeo kính bảo hộ và găng tay."
+      },
+      {
+        "text": "비상구와 소화기 위치를 미리 확인해 두세요.",
+        "pronunciation": "비상구와 소화기 위치를 미리 화긴해 두세요.",
+        "romanization": "bisangguwa sohwagi wichireul miri hwaginhae duseyo.",
+        "translationVi": "Hãy kiểm tra sẵn vị trí lối thoát hiểm và bình chữa cháy."
+      },
+      {
+        "text": "기계가 움직일 때는 손을 대면 안 됩니다.",
+        "pronunciation": "기계가 움지길 때는 소늘 대면 안 됨니다.",
+        "romanization": "gigyega umjigil ttaeneun soneul daemyeon an doemnida.",
+        "translationVi": "Khi máy đang chạy tuyệt đối không được chạm tay vào."
+      }
+    ],
+    "tokens": [
+      "안전모와",
+      "안전화를",
+      "꼭",
+      "착용하세요"
+    ]
+  },
+  {
+    "slug": "nha-may-chat-luong",
+    "title": "Nhà máy 3: Dây chuyền sản xuất & Kiểm tra QC",
+    "track": "factory",
+    "level": "",
+    "objective": "Giao tiếp trong quy trình lắp ráp, vận hành máy và phân loại hàng đạt chuẩn / hàng lỗi (불량품).",
+    "grammar": "Cấu trúc -(으)ㄴ 후에 (sau khi làm...) và -기 전에 (trước khi làm...) giúp mô tả chính xác trình tự thao tác trên dây chuyền sản xuất.",
+    "words": [
+      {
+        "hangul": "생산",
+        "hanja": "生産",
+        "sinoVi": "Sinh sản",
+        "pronunciation": "생산",
+        "romanization": "saengsan",
+        "meaningVi": "sản xuất",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "공정",
+        "hanja": "工程",
+        "sinoVi": "Công trình",
+        "pronunciation": "공정",
+        "romanization": "gongjeong",
+        "meaningVi": "công đoạn, quy trình",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "기계",
+        "hanja": "機械",
+        "sinoVi": "Cơ giới",
+        "pronunciation": "기계",
+        "romanization": "gigye",
+        "meaningVi": "máy móc",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "작동하다",
+        "hanja": "作動",
+        "sinoVi": "Tác động",
+        "pronunciation": "작똥하다",
+        "romanization": "jakttonghada",
+        "meaningVi": "vận hành, hoạt động",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": "Căng âm ㄱ+ㄷ → [작똥하다]."
+      },
+      {
+        "hangul": "부품",
+        "hanja": "部品",
+        "sinoVi": "Bộ phẩm",
+        "pronunciation": "부품",
+        "romanization": "bupum",
+        "meaningVi": "linh kiện, phụ tùng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "조립하다",
+        "hanja": "組立",
+        "sinoVi": "Tổ lập",
+        "pronunciation": "조리파다",
+        "romanization": "joripada",
+        "meaningVi": "lắp ráp",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": "Bật hơi hóa ㅂ+ㅎ → [조리파다]."
+      },
+      {
+        "hangul": "검사하다",
+        "hanja": "檢査",
+        "sinoVi": "Kiểm tra",
+        "pronunciation": "검사하다",
+        "romanization": "geomsahada",
+        "meaningVi": "kiểm tra, kiểm định",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "품질",
+        "hanja": "品質",
+        "sinoVi": "Phẩm chất",
+        "pronunciation": "품질",
+        "romanization": "pumjil",
+        "meaningVi": "chất lượng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "불량품",
+        "hanja": "不良品",
+        "sinoVi": "Bất lương phẩm",
+        "pronunciation": "불량품",
+        "romanization": "bullyangpum",
+        "meaningVi": "hàng lỗi, phế phẩm",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "정상",
+        "hanja": "正常",
+        "sinoVi": "Chính thường",
+        "pronunciation": "정상",
+        "romanization": "jeongsang",
+        "meaningVi": "bình thường, đạt chuẩn",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "부품을 조립한 후에 품질을 꼼꼼히 검사하세요.",
+        "pronunciation": "부푸믈 조리판 후에 품지를 꼼꼼히 검사하세요.",
+        "romanization": "bupumeul joripan hue pumjireul kkomkkomhi geomsahaseyo.",
+        "translationVi": "Sau khi lắp ráp linh kiện hãy kiểm tra kỹ chất lượng."
+      },
+      {
+        "text": "불량품이 나오면 따로 빨간 상자에 모아 두세요.",
+        "pronunciation": "불량푸미 나오면 따로 빨간 상자에 모아 두세요.",
+        "romanization": "bullyangpumi naomyeon ttaro ppalgan sangjae moa duseyo.",
+        "translationVi": "Nếu xuất hiện hàng lỗi hãy gom riêng vào thùng màu đỏ."
+      },
+      {
+        "text": "기계가 정상적으로 작동하는지 먼저 확인하겠습니다.",
+        "pronunciation": "기계가 정상저그로 작똥하는지 먼저 화긴하겓씀니다.",
+        "romanization": "gigyega jeongsangjeogeuro jakttonghaneunji meonjeo hwaginhagetsseumnida.",
+        "translationVi": "Tôi sẽ kiểm tra xem máy có vận hành bình thường không trước ạ."
+      },
+      {
+        "text": "이번 공정에서 불량률이 크게 줄었습니다.",
+        "pronunciation": "이번 공정에서 불량뉴리 크게 주럳씀니다.",
+        "romanization": "ibeon gongjeongeseo bullyangnyuri keuge jureotsseumnida.",
+        "translationVi": "Ở công đoạn này tỷ lệ hàng lỗi đã giảm rõ rệt."
+      },
+      {
+        "text": "오늘 생산 목표 수량을 모두 달성했습니다.",
+        "pronunciation": "오늘 생산 목표 수량을 모두 달성핻씀니다.",
+        "romanization": "oneul saengsan mokpyo suryangeul modu dalseonghaetsseumnida.",
+        "translationVi": "Hôm nay đã đạt đủ sản lượng mục tiêu rồi ạ."
+      }
+    ],
+    "tokens": [
+      "부품을",
+      "조립한",
+      "후에",
+      "검사하세요"
+    ]
+  },
+  {
+    "slug": "nha-may-kho-van",
+    "title": "Nhà máy 4: Báo cáo sự cố, Kho vận & Đóng gói",
+    "track": "factory",
+    "level": "",
+    "objective": "Báo cáo ngay khi máy hỏng, phối hợp đóng gói, kiểm kho và xuất hàng đúng hạn (납기).",
+    "grammar": "Cấu trúc -(으)면 바로 (nếu... thì lập tức...) cực kỳ quan trọng khi báo cáo sự cố trong xưởng: 기계가 고장 나면 바로 보고하세요.",
+    "words": [
+      {
+        "hangul": "고장",
+        "hanja": "故障",
+        "sinoVi": "Cố chướng",
+        "pronunciation": "고장",
+        "romanization": "gojang",
+        "meaningVi": "sự hỏng hóc",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "수리하다",
+        "hanja": "修理",
+        "sinoVi": "Tu lý",
+        "pronunciation": "수리하다",
+        "romanization": "surihada",
+        "meaningVi": "sửa chữa",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "보고하다",
+        "hanja": "報告",
+        "sinoVi": "Báo cáo",
+        "pronunciation": "보고하다",
+        "romanization": "bogohada",
+        "meaningVi": "báo cáo",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "창고",
+        "hanja": "倉庫",
+        "sinoVi": "Thương khố",
+        "pronunciation": "창고",
+        "romanization": "changgo",
+        "meaningVi": "nhà kho",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "포장하다",
+        "hanja": "包裝",
+        "sinoVi": "Bao trang",
+        "pronunciation": "포장하다",
+        "romanization": "pojanghada",
+        "meaningVi": "đóng gói",
+        "pos": "Động từ",
+        "irregular": "하다",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "상자",
+        "hanja": "箱子",
+        "sinoVi": "Tương tử",
+        "pronunciation": "상자",
+        "romanization": "sangja",
+        "meaningVi": "thùng, hộp",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "지게차",
+        "hanja": "",
+        "sinoVi": "",
+        "pronunciation": "지게차",
+        "romanization": "jigecha",
+        "meaningVi": "xe nâng hàng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "출하",
+        "hanja": "出荷",
+        "sinoVi": "Xuất hà",
+        "pronunciation": "출하",
+        "romanization": "chulha",
+        "meaningVi": "xuất hàng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      },
+      {
+        "hangul": "납기",
+        "hanja": "納期",
+        "sinoVi": "Nạp kỳ",
+        "pronunciation": "납끼",
+        "romanization": "napkki",
+        "meaningVi": "thời hạn giao hàng",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": "Căng âm ㅂ+ㄱ → [납끼]."
+      },
+      {
+        "hangul": "재고",
+        "hanja": "在庫",
+        "sinoVi": "Tại khố",
+        "pronunciation": "재고",
+        "romanization": "jaego",
+        "meaningVi": "hàng tồn kho",
+        "pos": "Danh từ",
+        "irregular": "",
+        "politeness": "",
+        "usageNote": ""
+      }
+    ],
+    "examples": [
+      {
+        "text": "반장님, 삼 번 기계가 고장 나서 멈췄습니다.",
+        "pronunciation": "반장님, 삼 번 기계가 고장 나서 멈춷씀니다.",
+        "romanization": "banjangnim, sam beon gigyega gojang naseo meomchwotsseumnida.",
+        "translationVi": "Tổ trưởng ơi, máy số 3 bị hỏng nên dừng lại rồi ạ."
+      },
+      {
+        "text": "알겠습니다. 바로 전원을 끄고 수리팀에 보고하겠습니다.",
+        "pronunciation": "알겓씀니다. 바로 저눠늘 끄고 수리티메 보고하겓씀니다.",
+        "romanization": "algetsseumnida. baro jeonwoneul kkeugo suritime bogohagetsseumnida.",
+        "translationVi": "Tôi rõ rồi. Hãy tắt nguồn ngay, tôi sẽ báo đội sửa chữa."
+      },
+      {
+        "text": "포장이 끝난 상자는 지게차로 창고에 옮겨 주세요.",
+        "pronunciation": "포장이 끈난 상자는 지게차로 창고에 옴겨 주세요.",
+        "romanization": "pojangi kkeunnan sangjaneun jigecharo changgoe omgyeo juseyo.",
+        "translationVi": "Các thùng đóng gói xong hãy dùng xe nâng chuyển vào kho nhé."
+      },
+      {
+        "text": "내일 오전 출하 물량의 재고를 다시 확인했습니다.",
+        "pronunciation": "내일 오전 출하 물량의 재고를 다시 화긴핻씀니다.",
+        "romanization": "naeil ojeon chulha mullyangui jaegoreul dasi hwaginhaetsseumnida.",
+        "translationVi": "Tôi đã kiểm tra lại tồn kho của lô hàng xuất sáng mai rồi ạ."
+      },
+      {
+        "text": "납기를 맞추기 위해 포장 속도를 조금 올립시다.",
+        "pronunciation": "납끼를 맏추기 위해 포장 속또를 조금 올립씨다.",
+        "romanization": "napkkireul matchugi wihae pojang sokttoreul jogeum ollipssida.",
+        "translationVi": "Để kịp hạn giao hàng, chúng ta hãy đẩy nhanh tốc độ đóng gói một chút."
+      }
+    ],
+    "tokens": [
+      "포장이",
+      "끝난",
+      "상자는",
+      "창고에",
+      "옮겨",
+      "주세요"
+    ]
+  }
+]
