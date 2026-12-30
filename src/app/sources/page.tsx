@@ -4,6 +4,8 @@ import koreanAudio from "../../../content/korean-audio.json";
 import { Brand } from "@/components/common";
 import { coverage } from "@/server/services/catalog";
 
+export const dynamic = "force-dynamic";
+
 export default async function SourcesPage() {
   const cov = await coverage();
   return (

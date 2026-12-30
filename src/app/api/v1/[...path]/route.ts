@@ -47,11 +47,18 @@ const noStore = { "Cache-Control": "private, no-store" };
 async function payload(req: NextRequest) {
   if (req.method === "GET") return {};
   const origin = req.headers.get("origin");
-  check(
-    !origin || origin === new URL(process.env.AUTH_URL || req.url).origin,
-    403,
-    "Nguồn gửi không hợp lệ.",
-  );
+  if (origin) {
+    const allowed = new Set<string>([new URL(req.url).origin]);
+    if (process.env.AUTH_URL) {
+      try {
+        allowed.add(new URL(process.env.AUTH_URL).origin);
+      } catch {}
+    }
+    const host = req.headers.get("x-forwarded-host") || req.headers.get("host");
+    const proto = req.headers.get("x-forwarded-proto") || "https";
+    if (host) allowed.add(`${proto}://${host}`);
+    check(allowed.has(origin), 403, "Nguồn gửi không hợp lệ.");
+  }
   check(
     req.headers.get("content-type")?.split(";")[0] === "application/json" &&
       req.headers.get("x-kinetopik") === "1",

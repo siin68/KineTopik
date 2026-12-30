@@ -13,6 +13,7 @@ const google = googleCredentials();
 const lifetime = 30 * 86400;
 
 export const { handlers, auth } = NextAuth({
+  trustHost: true,
   adapter: {
     ...PrismaAdapter(db),
     async linkAccount() {

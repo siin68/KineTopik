@@ -32,6 +32,9 @@ const nextConfig: NextConfig = {
     ];
   },
   serverExternalPackages: ["@node-rs/argon2", "pino", "pg"],
+  outputFileTracingIncludes: {
+    "/**": ["./content/krdict/entries.tsv.gz"],
+  },
   turbopack: {
     rules: {
       "*.css": {

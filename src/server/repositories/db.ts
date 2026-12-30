@@ -16,11 +16,16 @@ if (process.env.NODE_ENV === "development") {
   }
 }
 
+const connectionString =
+  process.env.DATABASE_URL ||
+  process.env.POSTGRES_PRISMA_URL ||
+  process.env.POSTGRES_URL;
+
 export const db = (globalDb.inetopikDb ??= new PrismaClient({
   adapter: new PrismaPg({
-    connectionString: process.env.DATABASE_URL,
+    connectionString,
     max: 8,
-    connectionTimeoutMillis: 6000,
+    connectionTimeoutMillis: 10000,
   }),
 }));
 
